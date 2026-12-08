@@ -17,8 +17,11 @@ export default function GeschichteTab({
     if (!activeTopic) return;
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(activeTopic.content);
+      // Strip **word** highlight markers so the voice doesn't read "Stern Stern"
+      const spokenText = activeTopic.content.replace(/\*\*(.*?)\*\*/g, "$1");
+      const utterance = new SpeechSynthesisUtterance(spokenText);
       utterance.lang = "de-DE";
+      utterance.rate = 0.4; // slow for beginners (default is 1)
       window.speechSynthesis.speak(utterance);
     } else {
       alert("Text-to-speech is not supported in your browser.");
