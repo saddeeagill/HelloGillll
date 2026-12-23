@@ -474,8 +474,8 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "stellen an",
     ihr: "stellt an",
     sie_Sie: "stellen an",
-    translation: "",
-    urdu: "مالزم رکھنا / کام پر رکھنا / hire to چالنا",
+    translation: "to hire / appoint / turn on",
+    urdu: "ملازم رکھنا / کام پر رکھنا",
     category: 'Regular Verbs',
     level: 'B1'
   },

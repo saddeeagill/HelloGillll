@@ -929,7 +929,7 @@ export const A1_NOUNS = [
   {
     "id": 104,
     "word": "Fahrrad",
-    "article": "der",
+    "article": "das",
     "plural": "Fahrräder",
     "translation": "bicycle","urdu": "سائیکل",
     "category": "Nouns",
@@ -1082,7 +1082,7 @@ export const A1_NOUNS = [
   {
     "id": 121,
     "word": "Flugzeug",
-    "article": "der",
+    "article": "das",
     "plural": "Flugzeuge",
     "translation": "airplane","urdu": "ہوائی جہاز",
     "category": "Nouns",
@@ -2324,7 +2324,7 @@ export const A1_NOUNS = [
   {
     "id": 259,
     "word": "Restaurant",
-    "article": "der",
+    "article": "das",
     "plural": "Restaurants",
     "translation": "restaurant","urdu": "ریسٹورنٹ",
     "category": "Nouns",
@@ -2693,7 +2693,7 @@ export const A1_NOUNS = [
   {
     "id": 300,
     "word": "Ticket",
-    "article": "der",
+    "article": "das",
     "plural": "Tickets",
     "translation": "ticket (event)","urdu": "ٹکٹ",
     "category": "Nouns",

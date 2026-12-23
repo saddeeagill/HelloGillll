@@ -1,6 +1,6 @@
 export const A2_ADVERBS = [
   { id: 1, word: 'normalerweise', translation: 'normally', category: 'Adverbs', level: 'A2', urdu: "عام طور پر" },
-  { id: 2, word: 'plötzlich', translation: 'suddenly', category: 'Adverbs', level: 'A2', urdu: "ö  اچانک" },
+  { id: 2, word: 'plötzlich', translation: 'suddenly', category: 'Adverbs', level: 'A2', urdu: "اچانک" },
   { id: 3, word: 'besonders', translation: 'especially', category: 'Adverbs', level: 'A2', urdu: "خاص طور پر" },
   { id: 4, word: 'eigentlich', translation: 'actually', category: 'Adverbs', level: 'A2', urdu: "دراصل" },
   { id: 5, word: 'endlich', translation: 'finally', category: 'Adverbs', level: 'A2', urdu: "آخر کار" },
@@ -13,8 +13,8 @@ export const A2_ADVERBS = [
   { id: 12, word: 'richtig', translation: 'properly', category: 'Adverbs', level: 'A2', urdu: "صحیح طریقے سے" },
   { id: 13, word: 'sicher', translation: 'certainly', category: 'Adverbs', level: 'A2', urdu: "یقیناً" },
   { id: 14, word: 'sogar', translation: 'even', category: 'Adverbs', level: 'A2', urdu: "یہاں تک کہ" },
-  { id: 15, word: 'überhaupt', translation: 'at all', category: 'Adverbs', level: 'A2', urdu: "ü   بالکل" },
-  { id: 16, word: 'übrigens', translation: 'by the way', category: 'Adverbs', level: 'A2', urdu: "ü    ویسے" },
+  { id: 15, word: 'überhaupt', translation: 'at all', category: 'Adverbs', level: 'A2', urdu: "بالکل" },
+  { id: 16, word: 'übrigens', translation: 'by the way', category: 'Adverbs', level: 'A2', urdu: "ویسے" },
   { id: 17, word: 'ungefähr', translation: 'approximately', category: 'Adverbs', level: 'A2', urdu: "تقریبًا  ä" },
   { id: 18, word: 'völlig', translation: 'completely', category: 'Adverbs', level: 'A2', urdu: "مکمل طور پر  ö" },
   { id: 19, word: 'wirklich', translation: 'really', category: 'Adverbs', level: 'A2', urdu: "واقعی" },

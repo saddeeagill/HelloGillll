@@ -136,7 +136,7 @@ export const B2_NOUNS_PART1 = [
   { id: 135, word: "Behandlungsmöglichkeit", article: "die", plural: "Behandlungsmöglichkeiten", translation: "Treatment option", urdu: "اختیار کا عالج", category: 'Nouns', level: 'B2' },
   { id: 136, word: "Behebung", article: "die", plural: "remedy,", translation: "remedy / elimination", urdu: "تدارک / خاتمہ", category: 'Nouns', level: 'B2' },
   { id: 137, word: "Behinderung", article: "die", plural: "Behinderungen", translation: "disability", urdu: "معذوری", category: 'Nouns', level: 'B2' },
-  { id: 138, word: "Bein", article: "die", plural: "Beine", translation: "leg", urdu: "ٹانگ", category: 'Nouns', level: 'B2' },
+  { id: 138, word: "Bein", article: "das", plural: "Beine", translation: "leg", urdu: "ٹانگ", category: 'Nouns', level: 'B2' },
   { id: 139, word: "Beitrag", article: "der", plural: "Beiträge", translation: "Contribution", urdu: "شراکت", category: 'Nouns', level: 'B2' },
   { id: 140, word: "Bekanntmachung", article: "die", plural: "Bekanntmachungen", translation: "notice", urdu: "نوٹس", category: 'Nouns', level: 'B2' },
   { id: 141, word: "Bekanntschaft", article: "die", plural: "Bekanntschaften", translation: "acquaintance", urdu: "واقفیت", category: 'Nouns', level: 'B2' },

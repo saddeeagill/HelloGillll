@@ -134,7 +134,7 @@ export const B1_NOUNS_PARTIAL = [
   { id: 133, word: "Begleiterin", article: "die", plural: "Begleiterinnen", translation: "companion", urdu: "ساتھی", category: 'Nouns', level: 'B1' },
   { id: 134, word: "Behandlungsmöglichkeit", article: "die", plural: "Behandlungsmöglichkeiten", translation: "Treatment option", urdu: "عالج کا اختیار", category: 'Nouns', level: 'B1' },
   { id: 135, word: "Behinderung", article: "die", plural: "Behinderungen", translation: "disability", urdu: "معذوری", category: 'Nouns', level: 'B1' },
-  { id: 136, word: "Bein", article: "die", plural: "Beine", translation: "leg", urdu: "ٹانگ", category: 'Nouns', level: 'B1' },
+  { id: 136, word: "Bein", article: "das", plural: "Beine", translation: "leg", urdu: "ٹانگ", category: 'Nouns', level: 'B1' },
   { id: 137, word: "Beitrag", article: "der", plural: "Beiträge", translation: "Contribution /", urdu: "شراکت مضمون", category: 'Nouns', level: 'B1' },
   { id: 138, word: "Bekanntmachung", article: "die", plural: "Bekanntmachungen", translation: "notice / announcement", urdu: "نوٹس", category: 'Nouns', level: 'B1' },
   { id: 139, word: "Bekanntschaft", article: "die", plural: "Bekanntschaften", translation: "acquaintance", urdu: "واقفیت", category: 'Nouns', level: 'B1' },

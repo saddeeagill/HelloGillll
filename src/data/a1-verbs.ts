@@ -576,14 +576,6 @@ export const A1_IRREGULAR_VERBS = [
     "category": "Irregular Verbs",
     "level": "A1", "urdu": "کھینچنا / منتقل ہونا" },
   {
-    "id": 73,
-    "word": "waschen",
-    "translation": "to wash",
-    "principalParts": "waschen - wusch - gewaschen",
-    "conjugation": "ich wasche\ndu wäschst\ner/sie/es wäscht\nwir waschen\nihr wascht\nSie/sie waschen",
-    "category": "Irregular Verbs",
-    "level": "A1", "urdu": "دھونا" },
-  {
     "id": 74,
     "word": "aufwachen",
     "translation": "to wake up",
