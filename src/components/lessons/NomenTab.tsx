@@ -129,7 +129,7 @@ export default function NomenTab({
                         {item.english}
                       </span>
                     ) : (
-                      <TranslateText text={item.singular} targetLang={selectedLangCode} />
+                      <TranslateText text={item.article ? `${item.article} ${item.singular}` : item.singular} targetLang={selectedLangCode} />
                     )}
                   </td>
                 </tr>

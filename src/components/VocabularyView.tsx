@@ -513,7 +513,7 @@ export default function VocabularyView({
                               {(item as any).urdu}
                             </span>
                           ) : (
-                            <TranslateText text={item.word} targetLang={selectedLangCode} />
+                            <TranslateText text={(item as any).article ? `${(item as any).article} ${item.word}` : item.word} targetLang={selectedLangCode} />
                           )}
                         </td>
                       )}

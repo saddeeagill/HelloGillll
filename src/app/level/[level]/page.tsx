@@ -89,8 +89,10 @@ export default function LevelPage() {
       } else if (selectedLangCode === 'ur') {
         nativeTranslations = filteredWords.map((item: any) => item.urdu || item.translation);
       } else {
-        const englishTexts = filteredWords.map((item: any) => item.translation);
-        nativeTranslations = await translateBatch(englishTexts, selectedLangCode);
+        const textsToTranslate = filteredWords.map((item: any) =>
+          isNoun && item.article ? `${item.article} ${item.word}` : item.translation
+        );
+        nativeTranslations = await translateBatch(textsToTranslate, selectedLangCode);
       }
 
       const rows = filteredWords.map((item: any, i) => {

@@ -2,6 +2,7 @@ export const A1_NOUNS = [
   {
     "id": 1,
     "word": "Abfahrt",
+    "article": "die",
     "plural": "Abfahrten",
     "translation": "departure","urdu": "روانگی",
     "category": "Nouns",
@@ -10,6 +11,7 @@ export const A1_NOUNS = [
   {
     "id": 2,
     "word": "Absender",
+    "article": "der",
     "plural": "Absender",
     "translation": "sender","urdu": "بھیجنے والا",
     "category": "Nouns",
@@ -18,6 +20,7 @@ export const A1_NOUNS = [
   {
     "id": 3,
     "word": "Achtung",
+    "article": "die",
     "plural": "",
     "translation": "attention","urdu": "توجہ / دھیان",
     "category": "Nouns",
@@ -26,6 +29,7 @@ export const A1_NOUNS = [
   {
     "id": 4,
     "word": "Adresse",
+    "article": "die",
     "plural": "Adressen",
     "translation": "address","urdu": "پتہ",
     "category": "Nouns",
@@ -34,6 +38,7 @@ export const A1_NOUNS = [
   {
     "id": 5,
     "word": "Alter",
+    "article": "der",
     "plural": "",
     "translation": "age","urdu": "عمر",
     "category": "Nouns",
@@ -42,6 +47,7 @@ export const A1_NOUNS = [
   {
     "id": 6,
     "word": "Angebot",
+    "article": "das",
     "plural": "Angebote",
     "translation": "offer","urdu": "پیشکش",
     "category": "Nouns",
@@ -50,6 +56,7 @@ export const A1_NOUNS = [
   {
     "id": 7,
     "word": "Anfang",
+    "article": "der",
     "plural": "Anfänge",
     "translation": "beginning","urdu": "آغاز",
     "category": "Nouns",
@@ -58,6 +65,7 @@ export const A1_NOUNS = [
   {
     "id": 8,
     "word": "Ankunft",
+    "article": "die",
     "plural": "Ankünfte",
     "translation": "arrival","urdu": "آمد",
     "category": "Nouns",
@@ -66,6 +74,7 @@ export const A1_NOUNS = [
   {
     "id": 9,
     "word": "Anmeldung",
+    "article": "die",
     "plural": "Anmeldungen",
     "translation": "registration","urdu": "رجسٹریشن",
     "category": "Nouns",
@@ -74,6 +83,7 @@ export const A1_NOUNS = [
   {
     "id": 10,
     "word": "Anrede",
+    "article": "die",
     "plural": "Anreden",
     "translation": "salutation","urdu": "سلام",
     "category": "Nouns",
@@ -82,6 +92,7 @@ export const A1_NOUNS = [
   {
     "id": 11,
     "word": "Anruf",
+    "article": "der",
     "plural": "Anrufe",
     "translation": "phone call","urdu": "فون کال",
     "category": "Nouns",
@@ -90,6 +101,7 @@ export const A1_NOUNS = [
   {
     "id": 12,
     "word": "Anrufbeantworter",
+    "article": "der",
     "plural": "Anrufbeantworter",
     "translation": "answering machine","urdu": "جواب دینے والی مشین",
     "category": "Nouns",
@@ -98,6 +110,7 @@ export const A1_NOUNS = [
   {
     "id": 13,
     "word": "Ansage",
+    "article": "die",
     "plural": "Ansagen",
     "translation": "announcement","urdu": "اعلان",
     "category": "Nouns",
@@ -106,6 +119,7 @@ export const A1_NOUNS = [
   {
     "id": 14,
     "word": "Anschluss",
+    "article": "der",
     "plural": "Anschlüsse",
     "translation": "connection","urdu": "کنکشن",
     "category": "Nouns",
@@ -114,6 +128,7 @@ export const A1_NOUNS = [
   {
     "id": 15,
     "word": "Antwort",
+    "article": "die",
     "plural": "Antworten",
     "translation": "answer","urdu": "جواب دیں۔",
     "category": "Nouns",
@@ -122,6 +137,7 @@ export const A1_NOUNS = [
   {
     "id": 16,
     "word": "Anzeige",
+    "article": "die",
     "plural": "Anzeigen",
     "translation": "advertisement","urdu": "اشتہار",
     "category": "Nouns",
@@ -130,6 +146,7 @@ export const A1_NOUNS = [
   {
     "id": 17,
     "word": "Apartment",
+    "article": "das",
     "plural": "Apartments",
     "translation": "apartment","urdu": "اپارٹمنٹ",
     "category": "Nouns",
@@ -138,6 +155,7 @@ export const A1_NOUNS = [
   {
     "id": 18,
     "word": "Apfel",
+    "article": "der",
     "plural": "Äpfel",
     "translation": "apple","urdu": "سیب",
     "category": "Nouns",
@@ -146,6 +164,7 @@ export const A1_NOUNS = [
   {
     "id": 19,
     "word": "Appetit",
+    "article": "der",
     "plural": "Appetit",
     "translation": "appetite","urdu": "بھوک",
     "category": "Nouns",
@@ -154,6 +173,7 @@ export const A1_NOUNS = [
   {
     "id": 20,
     "word": "Arbeit",
+    "article": "die",
     "plural": "Arbeiten",
     "translation": "work","urdu": "کام",
     "category": "Nouns",
@@ -162,6 +182,7 @@ export const A1_NOUNS = [
   {
     "id": 21,
     "word": "Arbeitsplatz",
+    "article": "der",
     "plural": "Arbeitsplätze",
     "translation": "workplace","urdu": "کام کی جگہ",
     "category": "Nouns",
@@ -170,6 +191,7 @@ export const A1_NOUNS = [
   {
     "id": 22,
     "word": "Arm",
+    "article": "der",
     "plural": "Arme",
     "translation": "arm","urdu": "بازو",
     "category": "Nouns",
@@ -178,6 +200,7 @@ export const A1_NOUNS = [
   {
     "id": 23,
     "word": "Arzt",
+    "article": "der",
     "plural": "Ärzte",
     "translation": "physician","urdu": "طبیب",
     "category": "Nouns",
@@ -186,6 +209,7 @@ export const A1_NOUNS = [
   {
     "id": 24,
     "word": "Aufgabe",
+    "article": "die",
     "plural": "Aufgaben",
     "translation": "task","urdu": "کام",
     "category": "Nouns",
@@ -194,6 +218,7 @@ export const A1_NOUNS = [
   {
     "id": 25,
     "word": "Aufzug",
+    "article": "der",
     "plural": "Aufzüge",
     "translation": "elevator / lift","urdu": "لفٹ",
     "category": "Nouns",
@@ -202,6 +227,7 @@ export const A1_NOUNS = [
   {
     "id": 26,
     "word": "Auge",
+    "article": "das",
     "plural": "Augen",
     "translation": "eye","urdu": "آنکھ",
     "category": "Nouns",
@@ -210,6 +236,7 @@ export const A1_NOUNS = [
   {
     "id": 27,
     "word": "Ausflug",
+    "article": "der",
     "plural": "Ausflüge",
     "translation": "excursion","urdu": "ضمنی سفر",
     "category": "Nouns",
@@ -218,6 +245,7 @@ export const A1_NOUNS = [
   {
     "id": 28,
     "word": "Ausgang",
+    "article": "der",
     "plural": "Ausgänge",
     "translation": "exit","urdu": "باہر نکلیں۔",
     "category": "Nouns",
@@ -226,6 +254,7 @@ export const A1_NOUNS = [
   {
     "id": 29,
     "word": "Auskunft",
+    "article": "die",
     "plural": "Auskünfte",
     "translation": "information","urdu": "معلومات",
     "category": "Nouns",
@@ -234,6 +263,7 @@ export const A1_NOUNS = [
   {
     "id": 30,
     "word": "Ausland",
+    "article": "das",
     "plural": "Ausland",
     "translation": "abroad","urdu": "بیرون ملک",
     "category": "Nouns",
@@ -242,6 +272,7 @@ export const A1_NOUNS = [
   {
     "id": 31,
     "word": "Ausländer",
+    "article": "der",
     "plural": "Ausländer",
     "translation": "foreigner","urdu": "غیر ملکی",
     "category": "Nouns",
@@ -250,6 +281,7 @@ export const A1_NOUNS = [
   {
     "id": 32,
     "word": "Aussage",
+    "article": "die",
     "plural": "Aussagen",
     "translation": "statement","urdu": "بیان",
     "category": "Nouns",
@@ -258,6 +290,7 @@ export const A1_NOUNS = [
   {
     "id": 33,
     "word": "Ausweis",
+    "article": "der",
     "plural": "Ausweise",
     "translation": "ID card","urdu": "شناختی کارڈ",
     "category": "Nouns",
@@ -266,6 +299,7 @@ export const A1_NOUNS = [
   {
     "id": 34,
     "word": "Auto",
+    "article": "das",
     "plural": "Autos",
     "translation": "car","urdu": "گاڑی",
     "category": "Nouns",
@@ -274,6 +308,7 @@ export const A1_NOUNS = [
   {
     "id": 35,
     "word": "Autobahn",
+    "article": "die",
     "plural": "Autobahnen",
     "translation": "highway","urdu": "ہائی وے",
     "category": "Nouns",
@@ -282,6 +317,7 @@ export const A1_NOUNS = [
   {
     "id": 36,
     "word": "Automat",
+    "article": "der",
     "plural": "Automaten",
     "translation": "vending machine","urdu": "وینڈنگ مشین",
     "category": "Nouns",
@@ -290,6 +326,7 @@ export const A1_NOUNS = [
   {
     "id": 37,
     "word": "Baby",
+    "article": "das",
     "plural": "Babys",
     "translation": "baby","urdu": "بچہ",
     "category": "Nouns",
@@ -298,6 +335,7 @@ export const A1_NOUNS = [
   {
     "id": 38,
     "word": "Bäckerei",
+    "article": "die",
     "plural": "Bäckereien",
     "translation": "bakery","urdu": "بیکری",
     "category": "Nouns",
@@ -306,6 +344,7 @@ export const A1_NOUNS = [
   {
     "id": 39,
     "word": "Bad",
+    "article": "das",
     "plural": "Bäder",
     "translation": "bathroom","urdu": "باتھ روم",
     "category": "Nouns",
@@ -314,6 +353,7 @@ export const A1_NOUNS = [
   {
     "id": 40,
     "word": "Bahn",
+    "article": "die",
     "plural": "Bahnen",
     "translation": "railway / train","urdu": "ریلوے / ٹرین",
     "category": "Nouns",
@@ -322,6 +362,7 @@ export const A1_NOUNS = [
   {
     "id": 41,
     "word": "Bahnhof",
+    "article": "der",
     "plural": "Bahnhöfe",
     "translation": "train station","urdu": "ریلوے اسٹیشن",
     "category": "Nouns",
@@ -330,6 +371,7 @@ export const A1_NOUNS = [
   {
     "id": 42,
     "word": "Bahnsteig",
+    "article": "der",
     "plural": "Bahnsteige",
     "translation": "platform","urdu": "پلیٹ فارم",
     "category": "Nouns",
@@ -338,6 +380,7 @@ export const A1_NOUNS = [
   {
     "id": 43,
     "word": "Balkon",
+    "article": "der",
     "plural": "Balkone",
     "translation": "balcony","urdu": "بالکنی",
     "category": "Nouns",
@@ -346,6 +389,7 @@ export const A1_NOUNS = [
   {
     "id": 44,
     "word": "Banane",
+    "article": "die",
     "plural": "Bananen",
     "translation": "banana","urdu": "کیلا",
     "category": "Nouns",
@@ -354,6 +398,7 @@ export const A1_NOUNS = [
   {
     "id": 45,
     "word": "Bank",
+    "article": "die",
     "plural": "Banken",
     "translation": "bank","urdu": "بینک",
     "category": "Nouns",
@@ -362,6 +407,7 @@ export const A1_NOUNS = [
   {
     "id": 46,
     "word": "Bauch",
+    "article": "der",
     "plural": "Bäuche",
     "translation": "belly","urdu": "پیٹ",
     "category": "Nouns",
@@ -370,6 +416,7 @@ export const A1_NOUNS = [
   {
     "id": 47,
     "word": "Baum",
+    "article": "der",
     "plural": "Bäume",
     "translation": "tree","urdu": "درخت",
     "category": "Nouns",
@@ -378,6 +425,7 @@ export const A1_NOUNS = [
   {
     "id": 48,
     "word": "Beamte",
+    "article": "die",
     "plural": "Beamten",
     "translation": "officer","urdu": "افسر",
     "category": "Nouns",
@@ -386,6 +434,7 @@ export const A1_NOUNS = [
   {
     "id": 49,
     "word": "Bein",
+    "article": "das",
     "plural": "Beine",
     "translation": "leg","urdu": "ٹانگ",
     "category": "Nouns",
@@ -394,6 +443,7 @@ export const A1_NOUNS = [
   {
     "id": 50,
     "word": "Beispiel",
+    "article": "das",
     "plural": "Beispiele",
     "translation": "example","urdu": "مثال",
     "category": "Nouns",
@@ -402,6 +452,7 @@ export const A1_NOUNS = [
   {
     "id": 51,
     "word": "Bekannte",
+    "article": "die",
     "plural": "Bekannten",
     "translation": "acquaintance","urdu": "واقف کار",
     "category": "Nouns",
@@ -410,6 +461,7 @@ export const A1_NOUNS = [
   {
     "id": 52,
     "word": "Beruf",
+    "article": "der",
     "plural": "Berufe",
     "translation": "profession","urdu": "پیشہ",
     "category": "Nouns",
@@ -418,6 +470,7 @@ export const A1_NOUNS = [
   {
     "id": 53,
     "word": "Bett",
+    "article": "das",
     "plural": "Betten",
     "translation": "bed","urdu": "بستر",
     "category": "Nouns",
@@ -426,6 +479,7 @@ export const A1_NOUNS = [
   {
     "id": 54,
     "word": "Bier",
+    "article": "das",
     "plural": "Biere",
     "translation": "beer","urdu": "بیئر",
     "category": "Nouns",
@@ -434,6 +488,7 @@ export const A1_NOUNS = [
   {
     "id": 55,
     "word": "Bild",
+    "article": "das",
     "plural": "Bilder",
     "translation": "picture","urdu": "تصویر",
     "category": "Nouns",
@@ -442,6 +497,7 @@ export const A1_NOUNS = [
   {
     "id": 56,
     "word": "Birne",
+    "article": "die",
     "plural": "Birnen",
     "translation": "pear","urdu": "ناشپاتی",
     "category": "Nouns",
@@ -450,6 +506,7 @@ export const A1_NOUNS = [
   {
     "id": 57,
     "word": "Bisschen",
+    "article": "das",
     "plural": "Bisschen",
     "translation": "a little","urdu": "تھوڑا سا",
     "category": "Nouns",
@@ -458,6 +515,7 @@ export const A1_NOUNS = [
   {
     "id": 58,
     "word": "Bleistift",
+    "article": "der",
     "plural": "Bleistifte",
     "translation": "pencil","urdu": "پنسل",
     "category": "Nouns",
@@ -466,6 +524,7 @@ export const A1_NOUNS = [
   {
     "id": 59,
     "word": "Blick",
+    "article": "der",
     "plural": "Blicke",
     "translation": "view / glance","urdu": "منظر / نظر",
     "category": "Nouns",
@@ -474,6 +533,7 @@ export const A1_NOUNS = [
   {
     "id": 60,
     "word": "Blume",
+    "article": "die",
     "plural": "Blumen",
     "translation": "flower","urdu": "پھول",
     "category": "Nouns",
@@ -482,6 +542,7 @@ export const A1_NOUNS = [
   {
     "id": 61,
     "word": "Bogen",
+    "article": "der",
     "plural": "Bögen",
     "translation": "sheet (of paper)","urdu": "کاغذ کا ورق",
     "category": "Nouns",
@@ -490,6 +551,7 @@ export const A1_NOUNS = [
   {
     "id": 62,
     "word": "Brief",
+    "article": "der",
     "plural": "Briefe",
     "translation": "letter","urdu": "خط",
     "category": "Nouns",
@@ -498,6 +560,7 @@ export const A1_NOUNS = [
   {
     "id": 63,
     "word": "Briefmarke",
+    "article": "die",
     "plural": "Briefmarken",
     "translation": "postage stamp","urdu": "ڈاک ٹکٹ",
     "category": "Nouns",
@@ -506,6 +569,7 @@ export const A1_NOUNS = [
   {
     "id": 64,
     "word": "Brot",
+    "article": "das",
     "plural": "Brote",
     "translation": "bread","urdu": "روٹی",
     "category": "Nouns",
@@ -514,6 +578,7 @@ export const A1_NOUNS = [
   {
     "id": 65,
     "word": "Brötchen",
+    "article": "das",
     "plural": "Brötchen",
     "translation": "bread rolls","urdu": "بریڈ رولس",
     "category": "Nouns",
@@ -522,6 +587,7 @@ export const A1_NOUNS = [
   {
     "id": 66,
     "word": "Bruder",
+    "article": "der",
     "plural": "Brüder",
     "translation": "brother","urdu": "بھائی",
     "category": "Nouns",
@@ -530,6 +596,7 @@ export const A1_NOUNS = [
   {
     "id": 67,
     "word": "Buch",
+    "article": "das",
     "plural": "Bücher",
     "translation": "book","urdu": "کتاب",
     "category": "Nouns",
@@ -538,6 +605,7 @@ export const A1_NOUNS = [
   {
     "id": 68,
     "word": "Buchstabe",
+    "article": "der",
     "plural": "Buchstaben",
     "translation": "letter (alphabet)","urdu": "حرف",
     "category": "Nouns",
@@ -546,6 +614,7 @@ export const A1_NOUNS = [
   {
     "id": 69,
     "word": "Bus",
+    "article": "der",
     "plural": "Busse",
     "translation": "bus","urdu": "بس",
     "category": "Nouns",
@@ -554,6 +623,7 @@ export const A1_NOUNS = [
   {
     "id": 70,
     "word": "Butter",
+    "article": "die",
     "plural": "Butter",
     "translation": "butter","urdu": "مکھن",
     "category": "Nouns",
@@ -562,6 +632,7 @@ export const A1_NOUNS = [
   {
     "id": 71,
     "word": "Café",
+    "article": "das",
     "plural": "Cafés",
     "translation": "cafe","urdu": "کیفے",
     "category": "Nouns",
@@ -570,6 +641,7 @@ export const A1_NOUNS = [
   {
     "id": 72,
     "word": "CD",
+    "article": "die",
     "plural": "CDs",
     "translation": "cd","urdu": "سی ڈی",
     "category": "Nouns",
@@ -578,6 +650,7 @@ export const A1_NOUNS = [
   {
     "id": 73,
     "word": "Chef",
+    "article": "der",
     "plural": "Chefs",
     "translation": "boss","urdu": "باس",
     "category": "Nouns",
@@ -586,6 +659,7 @@ export const A1_NOUNS = [
   {
     "id": 74,
     "word": "Computer",
+    "article": "der",
     "plural": "Computer",
     "translation": "computer","urdu": "کمپیوٹر",
     "category": "Nouns",
@@ -594,6 +668,7 @@ export const A1_NOUNS = [
   {
     "id": 75,
     "word": "Dame",
+    "article": "die",
     "plural": "Damen",
     "translation": "lady","urdu": "خاتون",
     "category": "Nouns",
@@ -602,6 +677,7 @@ export const A1_NOUNS = [
   {
     "id": 76,
     "word": "Dank",
+    "article": "der",
     "plural": "",
     "translation": "gratitude","urdu": "کا شکریہ",
     "category": "Nouns",
@@ -610,6 +686,7 @@ export const A1_NOUNS = [
   {
     "id": 77,
     "word": "Datum",
+    "article": "das",
     "plural": "Daten",
     "translation": "date","urdu": "تاریخ",
     "category": "Nouns",
@@ -618,6 +695,7 @@ export const A1_NOUNS = [
   {
     "id": 78,
     "word": "Disco",
+    "article": "die",
     "plural": "Discos",
     "translation": "disco","urdu": "ڈسکو",
     "category": "Nouns",
@@ -626,6 +704,7 @@ export const A1_NOUNS = [
   {
     "id": 79,
     "word": "Doktor",
+    "article": "der",
     "plural": "Doktoren",
     "translation": "doctor","urdu": "ڈاکٹر",
     "category": "Nouns",
@@ -634,6 +713,7 @@ export const A1_NOUNS = [
   {
     "id": 80,
     "word": "Doppelzimmer",
+    "article": "das",
     "plural": "Doppelzimmer",
     "translation": "double room","urdu": "ڈبل کمرہ",
     "category": "Nouns",
@@ -642,6 +722,7 @@ export const A1_NOUNS = [
   {
     "id": 81,
     "word": "Dorf",
+    "article": "das",
     "plural": "Dörfer",
     "translation": "village","urdu": "گاؤں",
     "category": "Nouns",
@@ -650,6 +731,7 @@ export const A1_NOUNS = [
   {
     "id": 82,
     "word": "Drucker",
+    "article": "der",
     "plural": "Drucker",
     "translation": "printer","urdu": "پرنٹر",
     "category": "Nouns",
@@ -658,6 +740,7 @@ export const A1_NOUNS = [
   {
     "id": 83,
     "word": "Durchsage",
+    "article": "die",
     "plural": "Durchsagen",
     "translation": "public announcement","urdu": "اعلان",
     "category": "Nouns",
@@ -666,6 +749,7 @@ export const A1_NOUNS = [
   {
     "id": 84,
     "word": "Durst",
+    "article": "der",
     "plural": "",
     "translation": "thirst","urdu": "پیاس",
     "category": "Nouns",
@@ -674,6 +758,7 @@ export const A1_NOUNS = [
   {
     "id": 85,
     "word": "Dusche",
+    "article": "die",
     "plural": "Duschen",
     "translation": "shower","urdu": "شاور",
     "category": "Nouns",
@@ -682,6 +767,7 @@ export const A1_NOUNS = [
   {
     "id": 86,
     "word": "Ecke",
+    "article": "die",
     "plural": "Ecken",
     "translation": "corner","urdu": "گوشہ",
     "category": "Nouns",
@@ -690,6 +776,7 @@ export const A1_NOUNS = [
   {
     "id": 87,
     "word": "Ehefrau",
+    "article": "die",
     "plural": "Ehefrauen",
     "translation": "wife","urdu": "بیوی",
     "category": "Nouns",
@@ -698,6 +785,7 @@ export const A1_NOUNS = [
   {
     "id": 88,
     "word": "Ehemann",
+    "article": "der",
     "plural": "Ehemänner",
     "translation": "husband","urdu": "شوہر",
     "category": "Nouns",
@@ -706,6 +794,7 @@ export const A1_NOUNS = [
   {
     "id": 89,
     "word": "Ei",
+    "article": "das",
     "plural": "Eier",
     "translation": "egg","urdu": "انڈا",
     "category": "Nouns",
@@ -714,6 +803,7 @@ export const A1_NOUNS = [
   {
     "id": 90,
     "word": "Eingang",
+    "article": "der",
     "plural": "Eingänge",
     "translation": "entrance","urdu": "داخلی راستہ",
     "category": "Nouns",
@@ -722,6 +812,7 @@ export const A1_NOUNS = [
   {
     "id": 91,
     "word": "Einladung",
+    "article": "die",
     "plural": "Einladungen",
     "translation": "invitation","urdu": "دعوت",
     "category": "Nouns",
@@ -730,6 +821,7 @@ export const A1_NOUNS = [
   {
     "id": 92,
     "word": "Eintritt",
+    "article": "der",
     "plural": "Eintritte",
     "translation": "admission","urdu": "داخلہ",
     "category": "Nouns",
@@ -738,6 +830,7 @@ export const A1_NOUNS = [
   {
     "id": 93,
     "word": "Einzelzimmer",
+    "article": "das",
     "plural": "Einzelzimmer",
     "translation": "single room","urdu": "سنگل کمرہ",
     "category": "Nouns",
@@ -746,6 +839,7 @@ export const A1_NOUNS = [
   {
     "id": 94,
     "word": "Eltern",
+    "article": "der",
     "plural": "Eltern",
     "translation": "parents","urdu": "والدین",
     "category": "Nouns",
@@ -754,6 +848,7 @@ export const A1_NOUNS = [
   {
     "id": 95,
     "word": "E-Mail",
+    "article": "der",
     "plural": "E-Mails",
     "translation": "e-mail","urdu": "ای میل",
     "category": "Nouns",
@@ -762,6 +857,7 @@ export const A1_NOUNS = [
   {
     "id": 96,
     "word": "Empfänger",
+    "article": "der",
     "plural": "Empfänger",
     "translation": "recipient","urdu": "وصول کنندہ",
     "category": "Nouns",
@@ -770,6 +866,7 @@ export const A1_NOUNS = [
   {
     "id": 97,
     "word": "Ende",
+    "article": "das",
     "plural": "Enden",
     "translation": "end","urdu": "ختم",
     "category": "Nouns",
@@ -778,6 +875,7 @@ export const A1_NOUNS = [
   {
     "id": 98,
     "word": "Entschuldigung",
+    "article": "die",
     "plural": "Entschuldigungen",
     "translation": "excuse me","urdu": "معاف کیجئے گا۔",
     "category": "Nouns",
@@ -786,6 +884,7 @@ export const A1_NOUNS = [
   {
     "id": 99,
     "word": "Ergebnis",
+    "article": "das",
     "plural": "Ergebnisse",
     "translation": "result","urdu": "نتیجہ",
     "category": "Nouns",
@@ -794,6 +893,7 @@ export const A1_NOUNS = [
   {
     "id": 100,
     "word": "Erwachsene",
+    "article": "die",
     "plural": "Erwachsenen",
     "translation": "adult","urdu": "بالغ",
     "category": "Nouns",
@@ -802,6 +902,7 @@ export const A1_NOUNS = [
   {
     "id": 101,
     "word": "Essen",
+    "article": "das",
     "plural": "",
     "translation": "food/meal","urdu": "کھانا",
     "category": "Nouns",
@@ -810,6 +911,7 @@ export const A1_NOUNS = [
   {
     "id": 102,
     "word": "Fahrer",
+    "article": "der",
     "plural": "Fahrer",
     "translation": "driver","urdu": "ڈرائیور",
     "category": "Nouns",
@@ -818,6 +920,7 @@ export const A1_NOUNS = [
   {
     "id": 103,
     "word": "Fahrkarte",
+    "article": "der",
     "plural": "Fahrkarten",
     "translation": "ticket","urdu": "ٹکٹ",
     "category": "Nouns",
@@ -826,6 +929,7 @@ export const A1_NOUNS = [
   {
     "id": 104,
     "word": "Fahrrad",
+    "article": "der",
     "plural": "Fahrräder",
     "translation": "bicycle","urdu": "سائیکل",
     "category": "Nouns",
@@ -834,6 +938,7 @@ export const A1_NOUNS = [
   {
     "id": 105,
     "word": "Familie",
+    "article": "die",
     "plural": "Familien",
     "translation": "family","urdu": "خاندان",
     "category": "Nouns",
@@ -842,6 +947,7 @@ export const A1_NOUNS = [
   {
     "id": 106,
     "word": "Familienname",
+    "article": "der",
     "plural": "Familiennamen",
     "translation": "surname","urdu": "کنیت",
     "category": "Nouns",
@@ -850,6 +956,7 @@ export const A1_NOUNS = [
   {
     "id": 107,
     "word": "Familienstand",
+    "article": "der",
     "plural": "Familienstände",
     "translation": "marital status","urdu": "ازدواجی حیثیت",
     "category": "Nouns",
@@ -858,6 +965,7 @@ export const A1_NOUNS = [
   {
     "id": 108,
     "word": "Farbe",
+    "article": "der",
     "plural": "Farben",
     "translation": "color","urdu": "رنگ",
     "category": "Nouns",
@@ -866,6 +974,7 @@ export const A1_NOUNS = [
   {
     "id": 109,
     "word": "Fax",
+    "article": "der",
     "plural": "Faxe",
     "translation": "fax","urdu": "فیکس",
     "category": "Nouns",
@@ -874,6 +983,7 @@ export const A1_NOUNS = [
   {
     "id": 110,
     "word": "Feier",
+    "article": "der",
     "plural": "Feiern",
     "translation": "celebration","urdu": "جشن",
     "category": "Nouns",
@@ -882,6 +992,7 @@ export const A1_NOUNS = [
   {
     "id": 111,
     "word": "Fehler",
+    "article": "der",
     "plural": "Fehler",
     "translation": "mistake","urdu": "غلطی",
     "category": "Nouns",
@@ -890,6 +1001,7 @@ export const A1_NOUNS = [
   {
     "id": 112,
     "word": "Feuer",
+    "article": "das",
     "plural": "Feuer",
     "translation": "fire","urdu": "آگ",
     "category": "Nouns",
@@ -898,6 +1010,7 @@ export const A1_NOUNS = [
   {
     "id": 113,
     "word": "Fieber",
+    "article": "der",
     "plural": "Fieber",
     "translation": "fever","urdu": "بخار",
     "category": "Nouns",
@@ -906,6 +1019,7 @@ export const A1_NOUNS = [
   {
     "id": 114,
     "word": "Film",
+    "article": "der",
     "plural": "Filme",
     "translation": "film","urdu": "فلم",
     "category": "Nouns",
@@ -914,6 +1028,7 @@ export const A1_NOUNS = [
   {
     "id": 115,
     "word": "Firma",
+    "article": "der",
     "plural": "Firmen",
     "translation": "company","urdu": "کمپنی",
     "category": "Nouns",
@@ -922,6 +1037,7 @@ export const A1_NOUNS = [
   {
     "id": 116,
     "word": "Fisch",
+    "article": "der",
     "plural": "Fische",
     "translation": "fish","urdu": "مچھلی",
     "category": "Nouns",
@@ -930,6 +1046,7 @@ export const A1_NOUNS = [
   {
     "id": 117,
     "word": "Flasche",
+    "article": "der",
     "plural": "Flaschen",
     "translation": "bottle","urdu": "بوتل",
     "category": "Nouns",
@@ -938,6 +1055,7 @@ export const A1_NOUNS = [
   {
     "id": 118,
     "word": "Fleisch",
+    "article": "das",
     "plural": "Fleisch",
     "translation": "meat","urdu": "گوشت",
     "category": "Nouns",
@@ -946,6 +1064,7 @@ export const A1_NOUNS = [
   {
     "id": 119,
     "word": "Abflug",
+    "article": "der",
     "plural": "Abflüge",
     "translation": "flight departure","urdu": "روانگی",
     "category": "Nouns",
@@ -954,6 +1073,7 @@ export const A1_NOUNS = [
   {
     "id": 120,
     "word": "Flughafen",
+    "article": "der",
     "plural": "Flughäfen",
     "translation": "airport","urdu": "ہوائی اڈے",
     "category": "Nouns",
@@ -962,6 +1082,7 @@ export const A1_NOUNS = [
   {
     "id": 121,
     "word": "Flugzeug",
+    "article": "der",
     "plural": "Flugzeuge",
     "translation": "airplane","urdu": "ہوائی جہاز",
     "category": "Nouns",
@@ -970,6 +1091,7 @@ export const A1_NOUNS = [
   {
     "id": 122,
     "word": "Formular",
+    "article": "der",
     "plural": "Formulare",
     "translation": "form","urdu": "فارم",
     "category": "Nouns",
@@ -978,6 +1100,7 @@ export const A1_NOUNS = [
   {
     "id": 123,
     "word": "Foto",
+    "article": "der",
     "plural": "Fotos",
     "translation": "photo","urdu": "تصویر",
     "category": "Nouns",
@@ -986,6 +1109,7 @@ export const A1_NOUNS = [
   {
     "id": 124,
     "word": "Frage",
+    "article": "der",
     "plural": "Fragen",
     "translation": "question","urdu": "سوال",
     "category": "Nouns",
@@ -994,6 +1118,7 @@ export const A1_NOUNS = [
   {
     "id": 125,
     "word": "Frau",
+    "article": "die",
     "plural": "Frauen",
     "translation": "woman","urdu": "عورت",
     "category": "Nouns",
@@ -1002,6 +1127,7 @@ export const A1_NOUNS = [
   {
     "id": 126,
     "word": "Freizeit",
+    "article": "der",
     "plural": "Freizeit",
     "translation": "leisure time","urdu": "فرصت کا وقت",
     "category": "Nouns",
@@ -1010,6 +1136,7 @@ export const A1_NOUNS = [
   {
     "id": 127,
     "word": "Freund",
+    "article": "der",
     "plural": "Freunde",
     "translation": "friend","urdu": "دوست",
     "category": "Nouns",
@@ -1018,6 +1145,7 @@ export const A1_NOUNS = [
   {
     "id": 128,
     "word": "Freundin",
+    "article": "die",
     "plural": "Freundinnen",
     "translation": "girlfriend","urdu": "گرل فرینڈ",
     "category": "Nouns",
@@ -1026,6 +1154,7 @@ export const A1_NOUNS = [
   {
     "id": 129,
     "word": "Frühstück",
+    "article": "der",
     "plural": "Frühstücke",
     "translation": "breakfast","urdu": "ناشتہ",
     "category": "Nouns",
@@ -1034,6 +1163,7 @@ export const A1_NOUNS = [
   {
     "id": 130,
     "word": "Führung",
+    "article": "die",
     "plural": "Führungen",
     "translation": "guide","urdu": "رہنما",
     "category": "Nouns",
@@ -1042,6 +1172,7 @@ export const A1_NOUNS = [
   {
     "id": 131,
     "word": "Fuss",
+    "article": "der",
     "plural": "Füsse",
     "translation": "foot","urdu": "پاؤں",
     "category": "Nouns",
@@ -1050,6 +1181,7 @@ export const A1_NOUNS = [
   {
     "id": 132,
     "word": "Fussball",
+    "article": "der",
     "plural": "Fussbälle",
     "translation": "football","urdu": "فٹ بال",
     "category": "Nouns",
@@ -1058,6 +1190,7 @@ export const A1_NOUNS = [
   {
     "id": 133,
     "word": "Garten",
+    "article": "der",
     "plural": "Gärten",
     "translation": "garden","urdu": "باغ",
     "category": "Nouns",
@@ -1066,6 +1199,7 @@ export const A1_NOUNS = [
   {
     "id": 134,
     "word": "Gast",
+    "article": "der",
     "plural": "Gäste",
     "translation": "guest","urdu": "مہمان",
     "category": "Nouns",
@@ -1074,6 +1208,7 @@ export const A1_NOUNS = [
   {
     "id": 135,
     "word": "Geburtsjahr",
+    "article": "der",
     "plural": "Geburtsjahre",
     "translation": "year of birth","urdu": "پیدائش کا سال",
     "category": "Nouns",
@@ -1082,6 +1217,7 @@ export const A1_NOUNS = [
   {
     "id": 136,
     "word": "Geburtsort",
+    "article": "der",
     "plural": "Geburtsorte",
     "translation": "place of birth","urdu": "جائے پیدائش",
     "category": "Nouns",
@@ -1090,6 +1226,7 @@ export const A1_NOUNS = [
   {
     "id": 137,
     "word": "Geburtstag",
+    "article": "der",
     "plural": "Geburtstage",
     "translation": "birthday","urdu": "سالگرہ",
     "category": "Nouns",
@@ -1098,6 +1235,7 @@ export const A1_NOUNS = [
   {
     "id": 138,
     "word": "Geld",
+    "article": "das",
     "plural": "Gelder",
     "translation": "money","urdu": "پیسہ",
     "category": "Nouns",
@@ -1106,6 +1244,7 @@ export const A1_NOUNS = [
   {
     "id": 139,
     "word": "Gemüse",
+    "article": "das",
     "plural": "Gemüse",
     "translation": "vegetables","urdu": "سبزیاں",
     "category": "Nouns",
@@ -1114,6 +1253,7 @@ export const A1_NOUNS = [
   {
     "id": 140,
     "word": "Gepäck",
+    "article": "das",
     "plural": "Gepäck",
     "translation": "baggage","urdu": "سامان",
     "category": "Nouns",
@@ -1122,6 +1262,7 @@ export const A1_NOUNS = [
   {
     "id": 141,
     "word": "Geschäft",
+    "article": "das",
     "plural": "Geschäfte",
     "translation": "business","urdu": "کاروبار",
     "category": "Nouns",
@@ -1130,6 +1271,7 @@ export const A1_NOUNS = [
   {
     "id": 142,
     "word": "Geschenk",
+    "article": "das",
     "plural": "Geschenke",
     "translation": "gift","urdu": "تحفہ",
     "category": "Nouns",
@@ -1138,6 +1280,7 @@ export const A1_NOUNS = [
   {
     "id": 143,
     "word": "Geschwister",
+    "article": "das",
     "plural": "Geschwister",
     "translation": "siblings","urdu": "بہن بھائی",
     "category": "Nouns",
@@ -1146,6 +1289,7 @@ export const A1_NOUNS = [
   {
     "id": 144,
     "word": "Gespräch",
+    "article": "das",
     "plural": "Gespräche",
     "translation": "conversation","urdu": "بات چیت",
     "category": "Nouns",
@@ -1154,6 +1298,7 @@ export const A1_NOUNS = [
   {
     "id": 145,
     "word": "Getränk",
+    "article": "das",
     "plural": "Getränke",
     "translation": "beverage","urdu": "مشروب",
     "category": "Nouns",
@@ -1162,6 +1307,7 @@ export const A1_NOUNS = [
   {
     "id": 146,
     "word": "Gewicht",
+    "article": "das",
     "plural": "Gewichte",
     "translation": "weight","urdu": "وزن",
     "category": "Nouns",
@@ -1170,6 +1316,7 @@ export const A1_NOUNS = [
   {
     "id": 147,
     "word": "Glas",
+    "article": "das",
     "plural": "Gläser",
     "translation": "glass","urdu": "گلاس / شیشہ",
     "category": "Nouns",
@@ -1178,6 +1325,7 @@ export const A1_NOUNS = [
   {
     "id": 148,
     "word": "Gleis",
+    "article": "das",
     "plural": "Gleise",
     "translation": "track","urdu": "پٹری / پلیٹ فارم",
     "category": "Nouns",
@@ -1186,6 +1334,7 @@ export const A1_NOUNS = [
   {
     "id": 149,
     "word": "Glück",
+    "article": "das",
     "plural": "Glück",
     "translation": "luck","urdu": "قسمت / خوش قسمتی",
     "category": "Nouns",
@@ -1194,6 +1343,7 @@ export const A1_NOUNS = [
   {
     "id": 150,
     "word": "Glückwunsch",
+    "article": "der",
     "plural": "Glückwünsche",
     "translation": "congratulations","urdu": "مبارکباد",
     "category": "Nouns",
@@ -1202,6 +1352,7 @@ export const A1_NOUNS = [
   {
     "id": 151,
     "word": "Grad",
+    "article": "der",
     "plural": "Grade",
     "translation": "degree","urdu": "ڈگری / درجہ",
     "category": "Nouns",
@@ -1210,6 +1361,7 @@ export const A1_NOUNS = [
   {
     "id": 152,
     "word": "Grösse",
+    "article": "der",
     "plural": "Grössen",
     "translation": "size","urdu": "سائز / قد",
     "category": "Nouns",
@@ -1218,6 +1370,7 @@ export const A1_NOUNS = [
   {
     "id": 153,
     "word": "Grosseltern",
+    "article": "der",
     "plural": "Grosseltern",
     "translation": "grandparents","urdu": "دادا دادی / نانا نانی",
     "category": "Nouns",
@@ -1226,6 +1379,7 @@ export const A1_NOUNS = [
   {
     "id": 154,
     "word": "Grossmutter",
+    "article": "der",
     "plural": "Grossmütter",
     "translation": "grandmother","urdu": "دادی / نانی",
     "category": "Nouns",
@@ -1234,6 +1388,7 @@ export const A1_NOUNS = [
   {
     "id": 155,
     "word": "Grossvater",
+    "article": "der",
     "plural": "Grossväter",
     "translation": "grandfather","urdu": "دادا / نانا",
     "category": "Nouns",
@@ -1242,6 +1397,7 @@ export const A1_NOUNS = [
   {
     "id": 156,
     "word": "Gruppe",
+    "article": "die",
     "plural": "Gruppen",
     "translation": "group","urdu": "گروپ / جماعت",
     "category": "Nouns",
@@ -1250,6 +1406,7 @@ export const A1_NOUNS = [
   {
     "id": 157,
     "word": "Gruss",
+    "article": "der",
     "plural": "Grüsse",
     "translation": "greeting","urdu": "سلام / دعا",
     "category": "Nouns",
@@ -1258,6 +1415,7 @@ export const A1_NOUNS = [
   {
     "id": 158,
     "word": "Haar",
+    "article": "das",
     "plural": "Haare",
     "translation": "hair","urdu": "بال",
     "category": "Nouns",
@@ -1266,6 +1424,7 @@ export const A1_NOUNS = [
   {
     "id": 159,
     "word": "Hähnchen",
+    "article": "das",
     "plural": "Hähnchen",
     "translation": "chicken","urdu": "مرغی کا گوشت",
     "category": "Nouns",
@@ -1274,6 +1433,7 @@ export const A1_NOUNS = [
   {
     "id": 160,
     "word": "Halbpension",
+    "article": "die",
     "plural": "Halbpensionen",
     "translation": "half board","urdu": "ہاف بورڈ (آدھا کھانا پینا)",
     "category": "Nouns",
@@ -1282,6 +1442,7 @@ export const A1_NOUNS = [
   {
     "id": 161,
     "word": "Halle",
+    "article": "die",
     "plural": "Hallen",
     "translation": "hall","urdu": "ہال / بڑا کمرہ",
     "category": "Nouns",
@@ -1290,6 +1451,7 @@ export const A1_NOUNS = [
   {
     "id": 162,
     "word": "Haltestelle",
+    "article": "die",
     "plural": "Haltestellen",
     "translation": "bus stop","urdu": "بس اسٹاپ / اسٹیشن",
     "category": "Nouns",
@@ -1298,6 +1460,7 @@ export const A1_NOUNS = [
   {
     "id": 163,
     "word": "Hand",
+    "article": "die",
     "plural": "Hände",
     "translation": "hand","urdu": "ہاتھ",
     "category": "Nouns",
@@ -1306,6 +1469,7 @@ export const A1_NOUNS = [
   {
     "id": 164,
     "word": "Handy",
+    "article": "das",
     "plural": "Handys",
     "translation": "mobile phone","urdu": "موبائل فون",
     "category": "Nouns",
@@ -1314,6 +1478,7 @@ export const A1_NOUNS = [
   {
     "id": 165,
     "word": "Haus",
+    "article": "das",
     "plural": "Häuser",
     "translation": "house","urdu": "گھر / مکان",
     "category": "Nouns",
@@ -1322,6 +1487,7 @@ export const A1_NOUNS = [
   {
     "id": 166,
     "word": "Hausaufgabe",
+    "article": "die",
     "plural": "Hausaufgaben",
     "translation": "homework","urdu": "ہوم ورک",
     "category": "Nouns",
@@ -1330,6 +1496,7 @@ export const A1_NOUNS = [
   {
     "id": 167,
     "word": "Hausfrau",
+    "article": "die",
     "plural": "Hausfrauen",
     "translation": "housewife","urdu": "گھریلو خاتون",
     "category": "Nouns",
@@ -1338,6 +1505,7 @@ export const A1_NOUNS = [
   {
     "id": 168,
     "word": "Hausmann",
+    "article": "der",
     "plural": "Hausmänner",
     "translation": "househusband","urdu": "گھر سنبھالنے والا مرد",
     "category": "Nouns",
@@ -1346,6 +1514,7 @@ export const A1_NOUNS = [
   {
     "id": 169,
     "word": "Heimat",
+    "article": "die",
     "plural": "Heimaten",
     "translation": "homeland","urdu": "وطن / آبائی وطن",
     "category": "Nouns",
@@ -1354,6 +1523,7 @@ export const A1_NOUNS = [
   {
     "id": 170,
     "word": "Herd",
+    "article": "der",
     "plural": "Herde",
     "translation": "stove","urdu": "چولہا",
     "category": "Nouns",
@@ -1362,6 +1532,7 @@ export const A1_NOUNS = [
   {
     "id": 171,
     "word": "Herr",
+    "article": "der",
     "plural": "Herren",
     "translation": "mister","urdu": "جناب / مسٹر",
     "category": "Nouns",
@@ -1370,6 +1541,7 @@ export const A1_NOUNS = [
   {
     "id": 172,
     "word": "Hilfe",
+    "article": "die",
     "plural": "Hilfen",
     "translation": "help","urdu": "مدد",
     "category": "Nouns",
@@ -1378,6 +1550,7 @@ export const A1_NOUNS = [
   {
     "id": 173,
     "word": "Hobby",
+    "article": "das",
     "plural": "Hobbys",
     "translation": "hobby","urdu": "مشغلہ",
     "category": "Nouns",
@@ -1386,6 +1559,7 @@ export const A1_NOUNS = [
   {
     "id": 174,
     "word": "Hochzeit",
+    "article": "die",
     "plural": "Hochzeiten",
     "translation": "wedding","urdu": "شادی",
     "category": "Nouns",
@@ -1394,6 +1568,7 @@ export const A1_NOUNS = [
   {
     "id": 175,
     "word": "Hotel",
+    "article": "das",
     "plural": "Hotels",
     "translation": "hotel","urdu": "ہوٹل",
     "category": "Nouns",
@@ -1402,6 +1577,7 @@ export const A1_NOUNS = [
   {
     "id": 176,
     "word": "Hund",
+    "article": "der",
     "plural": "Hunde",
     "translation": "dog","urdu": "کتا",
     "category": "Nouns",
@@ -1410,6 +1586,7 @@ export const A1_NOUNS = [
   {
     "id": 177,
     "word": "Hunger",
+    "article": "der",
     "plural": "Hunger",
     "translation": "hunger","urdu": "بھوک",
     "category": "Nouns",
@@ -1418,6 +1595,7 @@ export const A1_NOUNS = [
   {
     "id": 178,
     "word": "Information",
+    "article": "die",
     "plural": "Informationen",
     "translation": "information","urdu": "معلومات",
     "category": "Nouns",
@@ -1426,6 +1604,7 @@ export const A1_NOUNS = [
   {
     "id": 179,
     "word": "Internet",
+    "article": "das",
     "plural": "Internet",
     "translation": "internet","urdu": "انٹرنیٹ",
     "category": "Nouns",
@@ -1434,6 +1613,7 @@ export const A1_NOUNS = [
   {
     "id": 180,
     "word": "Jacke",
+    "article": "die",
     "plural": "Jacken",
     "translation": "jacket","urdu": "جیکٹ",
     "category": "Nouns",
@@ -1442,6 +1622,7 @@ export const A1_NOUNS = [
   {
     "id": 181,
     "word": "Job",
+    "article": "der",
     "plural": "Jobs",
     "translation": "job","urdu": "نوکری",
     "category": "Nouns",
@@ -1450,6 +1631,7 @@ export const A1_NOUNS = [
   {
     "id": 182,
     "word": "Jugendliche",
+    "article": "die",
     "plural": "Jugendlichen",
     "translation": "teenager","urdu": "نوجوان",
     "category": "Nouns",
@@ -1458,6 +1640,7 @@ export const A1_NOUNS = [
   {
     "id": 183,
     "word": "Junge",
+    "article": "der",
     "plural": "Jungen",
     "translation": "boy","urdu": "لڑکا",
     "category": "Nouns",
@@ -1466,6 +1649,7 @@ export const A1_NOUNS = [
   {
     "id": 184,
     "word": "Kaffee",
+    "article": "der",
     "plural": "Kaffees",
     "translation": "coffee","urdu": "کافی",
     "category": "Nouns",
@@ -1474,6 +1658,7 @@ export const A1_NOUNS = [
   {
     "id": 185,
     "word": "Karte",
+    "article": "die",
     "plural": "Karten",
     "translation": "card","urdu": "کارڈ / ٹکٹ",
     "category": "Nouns",
@@ -1482,6 +1667,7 @@ export const A1_NOUNS = [
   {
     "id": 186,
     "word": "Kartoffel",
+    "article": "die",
     "plural": "Kartoffeln",
     "translation": "potato","urdu": "آلو",
     "category": "Nouns",
@@ -1490,6 +1676,7 @@ export const A1_NOUNS = [
   {
     "id": 187,
     "word": "Kasse",
+    "article": "die",
     "plural": "Kassen",
     "translation": "cash register","urdu": "کیش کاؤنٹر",
     "category": "Nouns",
@@ -1498,6 +1685,7 @@ export const A1_NOUNS = [
   {
     "id": 188,
     "word": "Kind",
+    "article": "das",
     "plural": "Kinder",
     "translation": "child","urdu": "بچہ",
     "category": "Nouns",
@@ -1506,6 +1694,7 @@ export const A1_NOUNS = [
   {
     "id": 189,
     "word": "Kindergarten",
+    "article": "der",
     "plural": "Kindergärten",
     "translation": "kindergarten","urdu": "کنڈرگارٹن / بچوں کا اسکول",
     "category": "Nouns",
@@ -1514,6 +1703,7 @@ export const A1_NOUNS = [
   {
     "id": 190,
     "word": "Kino",
+    "article": "das",
     "plural": "Kinos",
     "translation": "cinema","urdu": "سنیما",
     "category": "Nouns",
@@ -1522,6 +1712,7 @@ export const A1_NOUNS = [
   {
     "id": 191,
     "word": "Klasse",
+    "article": "die",
     "plural": "Klassen",
     "translation": "class","urdu": "کلاس / درجہ",
     "category": "Nouns",
@@ -1530,6 +1721,7 @@ export const A1_NOUNS = [
   {
     "id": 192,
     "word": "Kleidung",
+    "article": "die",
     "plural": "Kleidung",
     "translation": "clothing","urdu": "کپڑے / لباس",
     "category": "Nouns",
@@ -1538,6 +1730,7 @@ export const A1_NOUNS = [
   {
     "id": 193,
     "word": "Koffer",
+    "article": "der",
     "plural": "Koffer",
     "translation": "suitcase","urdu": "سوٹ کیس / بیگ",
     "category": "Nouns",
@@ -1546,6 +1739,7 @@ export const A1_NOUNS = [
   {
     "id": 194,
     "word": "Kollege",
+    "article": "der",
     "plural": "Kollegen",
     "translation": "colleague","urdu": "ساتھی کام کرنے والا",
     "category": "Nouns",
@@ -1554,6 +1748,7 @@ export const A1_NOUNS = [
   {
     "id": 195,
     "word": "Konto",
+    "article": "das",
     "plural": "Konten",
     "translation": "account","urdu": "کھاتہ / بینک اکاؤنٹ",
     "category": "Nouns",
@@ -1562,6 +1757,7 @@ export const A1_NOUNS = [
   {
     "id": 196,
     "word": "Kopf",
+    "article": "der",
     "plural": "Köpfe",
     "translation": "head","urdu": "سر",
     "category": "Nouns",
@@ -1570,6 +1766,7 @@ export const A1_NOUNS = [
   {
     "id": 197,
     "word": "Küche",
+    "article": "die",
     "plural": "Küchen",
     "translation": "kitchen","urdu": "باورچی خانہ",
     "category": "Nouns",
@@ -1578,6 +1775,7 @@ export const A1_NOUNS = [
   {
     "id": 198,
     "word": "Kuchen",
+    "article": "der",
     "plural": "Kuchen",
     "translation": "cake","urdu": "کیک",
     "category": "Nouns",
@@ -1586,6 +1784,7 @@ export const A1_NOUNS = [
   {
     "id": 199,
     "word": "Kugelschreiber",
+    "article": "der",
     "plural": "Kugelschreiber",
     "translation": "pen","urdu": "پین",
     "category": "Nouns",
@@ -1594,6 +1793,7 @@ export const A1_NOUNS = [
   {
     "id": 200,
     "word": "Kühlschrank",
+    "article": "der",
     "plural": "Kühlschränke",
     "translation": "refrigerator","urdu": "فرج",
     "category": "Nouns",
@@ -1602,6 +1802,7 @@ export const A1_NOUNS = [
   {
     "id": 201,
     "word": "Kunde",
+    "article": "der",
     "plural": "Kunden",
     "translation": "customer","urdu": "گاہک",
     "category": "Nouns",
@@ -1610,6 +1811,7 @@ export const A1_NOUNS = [
   {
     "id": 202,
     "word": "Kurs",
+    "article": "der",
     "plural": "Kurse",
     "translation": "course","urdu": "کورس",
     "category": "Nouns",
@@ -1618,6 +1820,7 @@ export const A1_NOUNS = [
   {
     "id": 203,
     "word": "Laden",
+    "article": "der",
     "plural": "Läden",
     "translation": "shop","urdu": "دکان",
     "category": "Nouns",
@@ -1626,6 +1829,7 @@ export const A1_NOUNS = [
   {
     "id": 204,
     "word": "Land",
+    "article": "das",
     "plural": "Länder",
     "translation": "country","urdu": "ملک",
     "category": "Nouns",
@@ -1634,6 +1838,7 @@ export const A1_NOUNS = [
   {
     "id": 205,
     "word": "Leben",
+    "article": "das",
     "plural": "Leben",
     "translation": "life","urdu": "زندگی",
     "category": "Nouns",
@@ -1642,6 +1847,7 @@ export const A1_NOUNS = [
   {
     "id": 206,
     "word": "Lebensmittel",
+    "article": "das",
     "plural": "Lebensmittel",
     "translation": "groceries","urdu": "کھانے پینے کی اشیاء",
     "category": "Nouns",
@@ -1650,6 +1856,7 @@ export const A1_NOUNS = [
   {
     "id": 207,
     "word": "Lehrer",
+    "article": "der",
     "plural": "Lehrer",
     "translation": "teacher","urdu": "استاد",
     "category": "Nouns",
@@ -1658,6 +1865,7 @@ export const A1_NOUNS = [
   {
     "id": 208,
     "word": "Leute",
+    "article": "der",
     "plural": "Leute",
     "translation": "people","urdu": "لوگ",
     "category": "Nouns",
@@ -1666,6 +1874,7 @@ export const A1_NOUNS = [
   {
     "id": 209,
     "word": "Licht",
+    "article": "das",
     "plural": "Lichter",
     "translation": "light","urdu": "روشنی",
     "category": "Nouns",
@@ -1674,6 +1883,7 @@ export const A1_NOUNS = [
   {
     "id": 210,
     "word": "Lied",
+    "article": "das",
     "plural": "Lieder",
     "translation": "song","urdu": "گیت / گانا",
     "category": "Nouns",
@@ -1682,6 +1892,7 @@ export const A1_NOUNS = [
   {
     "id": 211,
     "word": "Lkw",
+    "article": "der",
     "plural": "Lkws",
     "translation": "truck","urdu": "ٹرک",
     "category": "Nouns",
@@ -1690,6 +1901,7 @@ export const A1_NOUNS = [
   {
     "id": 212,
     "word": "Lokal",
+    "article": "das",
     "plural": "Lokale",
     "translation": "restaurant/pub","urdu": "ریسٹورنٹ",
     "category": "Nouns",
@@ -1698,6 +1910,7 @@ export const A1_NOUNS = [
   {
     "id": 213,
     "word": "Lösung",
+    "article": "die",
     "plural": "Lösungen",
     "translation": "solution","urdu": "حل",
     "category": "Nouns",
@@ -1706,6 +1919,7 @@ export const A1_NOUNS = [
   {
     "id": 214,
     "word": "Mädchen",
+    "article": "das",
     "plural": "Mädchen",
     "translation": "girl","urdu": "لڑکی",
     "category": "Nouns",
@@ -1714,6 +1928,7 @@ export const A1_NOUNS = [
   {
     "id": 215,
     "word": "Mann",
+    "article": "der",
     "plural": "Männer",
     "translation": "man","urdu": "آدمی / شوہر",
     "category": "Nouns",
@@ -1722,6 +1937,7 @@ export const A1_NOUNS = [
   {
     "id": 216,
     "word": "Maschine",
+    "article": "die",
     "plural": "Maschinen",
     "translation": "machine","urdu": "مشین",
     "category": "Nouns",
@@ -1730,6 +1946,7 @@ export const A1_NOUNS = [
   {
     "id": 217,
     "word": "Meer",
+    "article": "das",
     "plural": "Meere",
     "translation": "sea","urdu": "سمندر",
     "category": "Nouns",
@@ -1738,6 +1955,7 @@ export const A1_NOUNS = [
   {
     "id": 218,
     "word": "Mensch",
+    "article": "der",
     "plural": "Menschen",
     "translation": "human","urdu": "انسان",
     "category": "Nouns",
@@ -1746,6 +1964,7 @@ export const A1_NOUNS = [
   {
     "id": 219,
     "word": "Miete",
+    "article": "die",
     "plural": "Mieten",
     "translation": "rent","urdu": "کرایہ",
     "category": "Nouns",
@@ -1754,6 +1973,7 @@ export const A1_NOUNS = [
   {
     "id": 220,
     "word": "Milch",
+    "article": "die",
     "plural": "Milch",
     "translation": "milk","urdu": "دودھ",
     "category": "Nouns",
@@ -1762,6 +1982,7 @@ export const A1_NOUNS = [
   {
     "id": 221,
     "word": "Mitte",
+    "article": "die",
     "plural": "Mitten",
     "translation": "middle","urdu": "درمیان",
     "category": "Nouns",
@@ -1770,6 +1991,7 @@ export const A1_NOUNS = [
   {
     "id": 222,
     "word": "Möbel",
+    "article": "das",
     "plural": "Möbel",
     "translation": "furniture","urdu": "فرنیچر",
     "category": "Nouns",
@@ -1778,6 +2000,7 @@ export const A1_NOUNS = [
   {
     "id": 223,
     "word": "Moment",
+    "article": "der",
     "plural": "Momente",
     "translation": "moment","urdu": "لمحہ",
     "category": "Nouns",
@@ -1786,6 +2009,7 @@ export const A1_NOUNS = [
   {
     "id": 224,
     "word": "Morgen",
+    "article": "der",
     "plural": "Morgen",
     "translation": "morning","urdu": "صبح",
     "category": "Nouns",
@@ -1794,6 +2018,7 @@ export const A1_NOUNS = [
   {
     "id": 225,
     "word": "Mund",
+    "article": "der",
     "plural": "Münder",
     "translation": "mouth","urdu": "منہ",
     "category": "Nouns",
@@ -1802,6 +2027,7 @@ export const A1_NOUNS = [
   {
     "id": 226,
     "word": "Mutter",
+    "article": "die",
     "plural": "Mütter",
     "translation": "mother","urdu": "ماں",
     "category": "Nouns",
@@ -1810,6 +2036,7 @@ export const A1_NOUNS = [
   {
     "id": 227,
     "word": "Name",
+    "article": "der",
     "plural": "Namen",
     "translation": "name","urdu": "نام",
     "category": "Nouns",
@@ -1818,6 +2045,7 @@ export const A1_NOUNS = [
   {
     "id": 228,
     "word": "Nummer",
+    "article": "die",
     "plural": "Nummern",
     "translation": "number","urdu": "نمبر",
     "category": "Nouns",
@@ -1826,6 +2054,7 @@ export const A1_NOUNS = [
   {
     "id": 229,
     "word": "Obst",
+    "article": "das",
     "plural": "Obst",
     "translation": "fruit","urdu": "پھل",
     "category": "Nouns",
@@ -1834,6 +2063,7 @@ export const A1_NOUNS = [
   {
     "id": 230,
     "word": "Oma",
+    "article": "die",
     "plural": "Omas",
     "translation": "grandma","urdu": "دادی / نانی",
     "category": "Nouns",
@@ -1842,6 +2072,7 @@ export const A1_NOUNS = [
   {
     "id": 231,
     "word": "Opa",
+    "article": "der",
     "plural": "Opas",
     "translation": "grandpa","urdu": "دادا / نانا",
     "category": "Nouns",
@@ -1850,6 +2081,7 @@ export const A1_NOUNS = [
   {
     "id": 232,
     "word": "Ordnung",
+    "article": "die",
     "plural": "Ordnungen",
     "translation": "order","urdu": "ترتیب / نظم و ضبط",
     "category": "Nouns",
@@ -1858,6 +2090,7 @@ export const A1_NOUNS = [
   {
     "id": 233,
     "word": "Ort",
+    "article": "der",
     "plural": "Orte",
     "translation": "place","urdu": "جگہ / مقام",
     "category": "Nouns",
@@ -1866,6 +2099,7 @@ export const A1_NOUNS = [
   {
     "id": 234,
     "word": "Papier",
+    "article": "das",
     "plural": "Papiere",
     "translation": "paper","urdu": "کاغذ",
     "category": "Nouns",
@@ -1874,6 +2108,7 @@ export const A1_NOUNS = [
   {
     "id": 235,
     "word": "Papiere",
+    "article": "der",
     "plural": "Papiere",
     "translation": "documents","urdu": "کاغذی دستاویزات",
     "category": "Nouns",
@@ -1882,6 +2117,7 @@ export const A1_NOUNS = [
   {
     "id": 236,
     "word": "Partner",
+    "article": "der",
     "plural": "Partner",
     "translation": "partner","urdu": "ساتھی / شریک",
     "category": "Nouns",
@@ -1890,6 +2126,7 @@ export const A1_NOUNS = [
   {
     "id": 237,
     "word": "Partnerin",
+    "article": "die",
     "plural": "Partnerinnen",
     "translation": "female partner","urdu": "خاتون ساتھی",
     "category": "Nouns",
@@ -1898,6 +2135,7 @@ export const A1_NOUNS = [
   {
     "id": 238,
     "word": "Party",
+    "article": "die",
     "plural": "Partys",
     "translation": "party","urdu": "پارٹی / تقریب",
     "category": "Nouns",
@@ -1906,6 +2144,7 @@ export const A1_NOUNS = [
   {
     "id": 239,
     "word": "Pass",
+    "article": "der",
     "plural": "Pässe",
     "translation": "passport","urdu": "پاسپورٹ",
     "category": "Nouns",
@@ -1914,6 +2153,7 @@ export const A1_NOUNS = [
   {
     "id": 240,
     "word": "Pause",
+    "article": "die",
     "plural": "Pausen",
     "translation": "break","urdu": "وقفہ",
     "category": "Nouns",
@@ -1922,6 +2162,7 @@ export const A1_NOUNS = [
   {
     "id": 241,
     "word": "Platz",
+    "article": "der",
     "plural": "Plätze",
     "translation": "seat","urdu": "سیٹ / جگہ",
     "category": "Nouns",
@@ -1930,6 +2171,7 @@ export const A1_NOUNS = [
   {
     "id": 242,
     "word": "Polizei",
+    "article": "die",
     "plural": "Polizei",
     "translation": "police","urdu": "پولیس",
     "category": "Nouns",
@@ -1938,6 +2180,7 @@ export const A1_NOUNS = [
   {
     "id": 243,
     "word": "Pommes frites",
+    "article": "der",
     "plural": "Pommes frites",
     "translation": "french fries","urdu": "آلو کے چپس",
     "category": "Nouns",
@@ -1946,6 +2189,7 @@ export const A1_NOUNS = [
   {
     "id": 244,
     "word": "Post",
+    "article": "der",
     "plural": "Post",
     "translation": "mail / post office","urdu": "ڈاک / ڈاک خانہ",
     "category": "Nouns",
@@ -1954,6 +2198,7 @@ export const A1_NOUNS = [
   {
     "id": 245,
     "word": "Postleitzahl",
+    "article": "der",
     "plural": "Postleitzahlen",
     "translation": "postal code","urdu": "پوسٹل کوڈ",
     "category": "Nouns",
@@ -1962,6 +2207,7 @@ export const A1_NOUNS = [
   {
     "id": 246,
     "word": "Praktikum",
+    "article": "das",
     "plural": "Praktika",
     "translation": "internship","urdu": "انٹرنشپ / تربیتی دورہ",
     "category": "Nouns",
@@ -1970,6 +2216,7 @@ export const A1_NOUNS = [
   {
     "id": 247,
     "word": "Praxis",
+    "article": "der",
     "plural": "Praxen",
     "translation": "practice (e.g. doctor's)","urdu": "ڈاکٹر کا کلینک / عملی کام",
     "category": "Nouns",
@@ -1978,6 +2225,7 @@ export const A1_NOUNS = [
   {
     "id": 248,
     "word": "Preis",
+    "article": "der",
     "plural": "Preise",
     "translation": "price","urdu": "قیمت",
     "category": "Nouns",
@@ -1986,6 +2234,7 @@ export const A1_NOUNS = [
   {
     "id": 249,
     "word": "Problem",
+    "article": "der",
     "plural": "Probleme",
     "translation": "problem","urdu": "مسئلہ",
     "category": "Nouns",
@@ -1994,6 +2243,7 @@ export const A1_NOUNS = [
   {
     "id": 250,
     "word": "Prospekt",
+    "article": "der",
     "plural": "Prospekte",
     "translation": "brochure","urdu": "معلوماتی کتابچہ",
     "category": "Nouns",
@@ -2002,6 +2252,7 @@ export const A1_NOUNS = [
   {
     "id": 251,
     "word": "Prüfung",
+    "article": "die",
     "plural": "Prüfungen",
     "translation": "exam","urdu": "امتحان",
     "category": "Nouns",
@@ -2010,6 +2261,7 @@ export const A1_NOUNS = [
   {
     "id": 252,
     "word": "Raum",
+    "article": "das",
     "plural": "Räume",
     "translation": "room","urdu": "کمرہ / جگہ",
     "category": "Nouns",
@@ -2018,6 +2270,7 @@ export const A1_NOUNS = [
   {
     "id": 253,
     "word": "Rechnung",
+    "article": "die",
     "plural": "Rechnungen",
     "translation": "bill","urdu": "بل / رسید",
     "category": "Nouns",
@@ -2026,6 +2279,7 @@ export const A1_NOUNS = [
   {
     "id": 254,
     "word": "Reis",
+    "article": "der",
     "plural": "Reis",
     "translation": "rice","urdu": "چاول",
     "category": "Nouns",
@@ -2034,6 +2288,7 @@ export const A1_NOUNS = [
   {
     "id": 255,
     "word": "Reise",
+    "article": "der",
     "plural": "Reisen",
     "translation": "trip / journey","urdu": "سفر",
     "category": "Nouns",
@@ -2042,6 +2297,7 @@ export const A1_NOUNS = [
   {
     "id": 256,
     "word": "Reisebüro",
+    "article": "der",
     "plural": "Reisebüros",
     "translation": "travel agency","urdu": "ٹریول ایجنسی",
     "category": "Nouns",
@@ -2050,6 +2306,7 @@ export const A1_NOUNS = [
   {
     "id": 257,
     "word": "Reiseführer",
+    "article": "der",
     "plural": "Reiseführer",
     "translation": "travel guide","urdu": "ٹریول گائیڈ",
     "category": "Nouns",
@@ -2058,6 +2315,7 @@ export const A1_NOUNS = [
   {
     "id": 258,
     "word": "Reparatur",
+    "article": "die",
     "plural": "Reparaturen",
     "translation": "repair","urdu": "مرمت",
     "category": "Nouns",
@@ -2066,6 +2324,7 @@ export const A1_NOUNS = [
   {
     "id": 259,
     "word": "Restaurant",
+    "article": "der",
     "plural": "Restaurants",
     "translation": "restaurant","urdu": "ریسٹورنٹ",
     "category": "Nouns",
@@ -2074,6 +2333,7 @@ export const A1_NOUNS = [
   {
     "id": 260,
     "word": "Rezeption",
+    "article": "die",
     "plural": "Rezeptionen",
     "translation": "reception","urdu": "ریسیپشن",
     "category": "Nouns",
@@ -2082,6 +2342,7 @@ export const A1_NOUNS = [
   {
     "id": 261,
     "word": "Saft",
+    "article": "der",
     "plural": "Säfte",
     "translation": "juice","urdu": "جوس",
     "category": "Nouns",
@@ -2090,6 +2351,7 @@ export const A1_NOUNS = [
   {
     "id": 262,
     "word": "Salat",
+    "article": "der",
     "plural": "Salate",
     "translation": "salad","urdu": "سلاد",
     "category": "Nouns",
@@ -2098,6 +2360,7 @@ export const A1_NOUNS = [
   {
     "id": 263,
     "word": "Salz",
+    "article": "das",
     "plural": "Salz",
     "translation": "salt","urdu": "نمک",
     "category": "Nouns",
@@ -2106,6 +2369,7 @@ export const A1_NOUNS = [
   {
     "id": 264,
     "word": "Satz",
+    "article": "der",
     "plural": "Sätze",
     "translation": "sentence","urdu": "جملہ",
     "category": "Nouns",
@@ -2114,6 +2378,7 @@ export const A1_NOUNS = [
   {
     "id": 265,
     "word": "S-Bahn",
+    "article": "der",
     "plural": "S-Bahnen",
     "translation": "suburban train","urdu": "شہری ٹرین",
     "category": "Nouns",
@@ -2122,6 +2387,7 @@ export const A1_NOUNS = [
   {
     "id": 266,
     "word": "Schalter",
+    "article": "der",
     "plural": "Schalter",
     "translation": "counter","urdu": "کاؤنٹر",
     "category": "Nouns",
@@ -2130,6 +2396,7 @@ export const A1_NOUNS = [
   {
     "id": 267,
     "word": "Schild",
+    "article": "der",
     "plural": "Schilder",
     "translation": "sign","urdu": "سائن بورڈ / تختی",
     "category": "Nouns",
@@ -2138,6 +2405,7 @@ export const A1_NOUNS = [
   {
     "id": 268,
     "word": "Schinken",
+    "article": "der",
     "plural": "Schinken",
     "translation": "ham","urdu": "ہیم (سور کا گوشت)",
     "category": "Nouns",
@@ -2146,6 +2414,7 @@ export const A1_NOUNS = [
   {
     "id": 269,
     "word": "Schluss",
+    "article": "der",
     "plural": "Schlüsse",
     "translation": "conclusion / end","urdu": "خاتمہ",
     "category": "Nouns",
@@ -2154,6 +2423,7 @@ export const A1_NOUNS = [
   {
     "id": 270,
     "word": "Schlüssel",
+    "article": "der",
     "plural": "Schlüssel",
     "translation": "key","urdu": "چابی",
     "category": "Nouns",
@@ -2162,6 +2432,7 @@ export const A1_NOUNS = [
   {
     "id": 271,
     "word": "Schrank",
+    "article": "der",
     "plural": "Schränke",
     "translation": "closet / cupboard","urdu": "الماری",
     "category": "Nouns",
@@ -2170,6 +2441,7 @@ export const A1_NOUNS = [
   {
     "id": 272,
     "word": "Schuh",
+    "article": "der",
     "plural": "Schuhe",
     "translation": "shoe","urdu": "جوتا",
     "category": "Nouns",
@@ -2178,6 +2450,7 @@ export const A1_NOUNS = [
   {
     "id": 273,
     "word": "Schule",
+    "article": "die",
     "plural": "Schulen",
     "translation": "school","urdu": "اسکول",
     "category": "Nouns",
@@ -2186,6 +2459,7 @@ export const A1_NOUNS = [
   {
     "id": 274,
     "word": "Schüler",
+    "article": "der",
     "plural": "Schüler",
     "translation": "pupil / student","urdu": "طالب علم",
     "category": "Nouns",
@@ -2194,6 +2468,7 @@ export const A1_NOUNS = [
   {
     "id": 275,
     "word": "Schwester",
+    "article": "die",
     "plural": "Schwestern",
     "translation": "sister","urdu": "بہن",
     "category": "Nouns",
@@ -2202,6 +2477,7 @@ export const A1_NOUNS = [
   {
     "id": 276,
     "word": "See",
+    "article": "der",
     "plural": "Seen",
     "translation": "lake","urdu": "جھیل",
     "category": "Nouns",
@@ -2210,6 +2486,7 @@ export const A1_NOUNS = [
   {
     "id": 277,
     "word": "Sehenswürdigkeit",
+    "article": "die",
     "plural": "Sehenswürdigkeiten",
     "translation": "tourist attraction","urdu": "سیاحتی مقام",
     "category": "Nouns",
@@ -2218,6 +2495,7 @@ export const A1_NOUNS = [
   {
     "id": 278,
     "word": "Sohn",
+    "article": "der",
     "plural": "Söhne",
     "translation": "son","urdu": "بیٹا",
     "category": "Nouns",
@@ -2226,6 +2504,7 @@ export const A1_NOUNS = [
   {
     "id": 279,
     "word": "Sonne",
+    "article": "der",
     "plural": "Sonnen",
     "translation": "sun","urdu": "سورج",
     "category": "Nouns",
@@ -2234,6 +2513,7 @@ export const A1_NOUNS = [
   {
     "id": 280,
     "word": "Speisekarte",
+    "article": "der",
     "plural": "Speisekarten",
     "translation": "menu","urdu": "مینو کارڈ",
     "category": "Nouns",
@@ -2242,6 +2522,7 @@ export const A1_NOUNS = [
   {
     "id": 281,
     "word": "Sport",
+    "article": "der",
     "plural": "Sport",
     "translation": "sport","urdu": "کھیل",
     "category": "Nouns",
@@ -2250,6 +2531,7 @@ export const A1_NOUNS = [
   {
     "id": 282,
     "word": "Sprache",
+    "article": "der",
     "plural": "Sprachen",
     "translation": "language","urdu": "زبان",
     "category": "Nouns",
@@ -2258,6 +2540,7 @@ export const A1_NOUNS = [
   {
     "id": 283,
     "word": "Stadt",
+    "article": "die",
     "plural": "Städte",
     "translation": "city","urdu": "شہر",
     "category": "Nouns",
@@ -2266,6 +2549,7 @@ export const A1_NOUNS = [
   {
     "id": 284,
     "word": "Stelle",
+    "article": "der",
     "plural": "Stellen",
     "translation": "job position / place","urdu": "نوکری کی جگہ / مقام",
     "category": "Nouns",
@@ -2274,6 +2558,7 @@ export const A1_NOUNS = [
   {
     "id": 285,
     "word": "Stock",
+    "article": "der",
     "plural": "Stockwerke",
     "translation": "floor (storey)","urdu": "منزل (عمارت کی)",
     "category": "Nouns",
@@ -2282,6 +2567,7 @@ export const A1_NOUNS = [
   {
     "id": 286,
     "word": "Strasse",
+    "article": "der",
     "plural": "Strassen",
     "translation": "street","urdu": "سڑک",
     "category": "Nouns",
@@ -2290,6 +2576,7 @@ export const A1_NOUNS = [
   {
     "id": 287,
     "word": "Strassenbahn",
+    "article": "der",
     "plural": "Strassenbahnen",
     "translation": "tram","urdu": "ٹرام",
     "category": "Nouns",
@@ -2298,6 +2585,7 @@ export const A1_NOUNS = [
   {
     "id": 288,
     "word": "Studium",
+    "article": "das",
     "plural": "Studien",
     "translation": "academic studies","urdu": "اعلیٰ تعلیم / مطالعہ",
     "category": "Nouns",
@@ -2306,6 +2594,7 @@ export const A1_NOUNS = [
   {
     "id": 289,
     "word": "Student",
+    "article": "der",
     "plural": "Studenten",
     "translation": "student","urdu": "طالب علم",
     "category": "Nouns",
@@ -2314,6 +2603,7 @@ export const A1_NOUNS = [
   {
     "id": 290,
     "word": "Stunde",
+    "article": "der",
     "plural": "Stunden",
     "translation": "hour","urdu": "گھنٹہ",
     "category": "Nouns",
@@ -2322,6 +2612,7 @@ export const A1_NOUNS = [
   {
     "id": 291,
     "word": "Tasche",
+    "article": "der",
     "plural": "Taschen",
     "translation": "bag","urdu": "بیگ / تھیلا",
     "category": "Nouns",
@@ -2330,6 +2621,7 @@ export const A1_NOUNS = [
   {
     "id": 292,
     "word": "Taxi",
+    "article": "der",
     "plural": "Taxis",
     "translation": "taxi","urdu": "ٹیکسی",
     "category": "Nouns",
@@ -2338,6 +2630,7 @@ export const A1_NOUNS = [
   {
     "id": 293,
     "word": "Tee",
+    "article": "der",
     "plural": "Tees",
     "translation": "tea","urdu": "چائے",
     "category": "Nouns",
@@ -2346,6 +2639,7 @@ export const A1_NOUNS = [
   {
     "id": 294,
     "word": "Teil",
+    "article": "der",
     "plural": "Teile",
     "translation": "part","urdu": "حصہ",
     "category": "Nouns",
@@ -2354,6 +2648,7 @@ export const A1_NOUNS = [
   {
     "id": 295,
     "word": "Telefon",
+    "article": "der",
     "plural": "Telefone",
     "translation": "telephone","urdu": "ٹیلیفون",
     "category": "Nouns",
@@ -2362,6 +2657,7 @@ export const A1_NOUNS = [
   {
     "id": 296,
     "word": "Termin",
+    "article": "die",
     "plural": "Termine",
     "translation": "appointment","urdu": "ملاقات کا وقت",
     "category": "Nouns",
@@ -2370,6 +2666,7 @@ export const A1_NOUNS = [
   {
     "id": 297,
     "word": "Test",
+    "article": "der",
     "plural": "Tests",
     "translation": "test","urdu": "ٹیسٹ",
     "category": "Nouns",
@@ -2378,6 +2675,7 @@ export const A1_NOUNS = [
   {
     "id": 298,
     "word": "Text",
+    "article": "der",
     "plural": "Texte",
     "translation": "text","urdu": "ٹیکسٹ / متن",
     "category": "Nouns",
@@ -2386,6 +2684,7 @@ export const A1_NOUNS = [
   {
     "id": 299,
     "word": "Thema",
+    "article": "das",
     "plural": "Themen",
     "translation": "topic","urdu": "موضوع",
     "category": "Nouns",
@@ -2394,6 +2693,7 @@ export const A1_NOUNS = [
   {
     "id": 300,
     "word": "Ticket",
+    "article": "der",
     "plural": "Tickets",
     "translation": "ticket (event)","urdu": "ٹکٹ",
     "category": "Nouns",
@@ -2402,6 +2702,7 @@ export const A1_NOUNS = [
   {
     "id": 301,
     "word": "Tisch",
+    "article": "der",
     "plural": "Tische",
     "translation": "table","urdu": "میز",
     "category": "Nouns",
@@ -2410,6 +2711,7 @@ export const A1_NOUNS = [
   {
     "id": 302,
     "word": "Tochter",
+    "article": "die",
     "plural": "Töchter",
     "translation": "daughter","urdu": "بیٹی",
     "category": "Nouns",
@@ -2418,6 +2720,7 @@ export const A1_NOUNS = [
   {
     "id": 303,
     "word": "Toilette",
+    "article": "die",
     "plural": "Toiletten",
     "translation": "toilet","urdu": "بیت الخلا",
     "category": "Nouns",
@@ -2426,6 +2729,7 @@ export const A1_NOUNS = [
   {
     "id": 304,
     "word": "Tomate",
+    "article": "die",
     "plural": "Tomaten",
     "translation": "tomato","urdu": "ٹماٹر",
     "category": "Nouns",
@@ -2434,6 +2738,7 @@ export const A1_NOUNS = [
   {
     "id": 305,
     "word": "Treppe",
+    "article": "die",
     "plural": "Treppen",
     "translation": "stairs","urdu": "سیڑھیاں",
     "category": "Nouns",
@@ -2442,6 +2747,7 @@ export const A1_NOUNS = [
   {
     "id": 306,
     "word": "Tür",
+    "article": "die",
     "plural": "Türen",
     "translation": "door","urdu": "دروازہ",
     "category": "Nouns",
@@ -2450,6 +2756,7 @@ export const A1_NOUNS = [
   {
     "id": 307,
     "word": "Tüte",
+    "article": "der",
     "plural": "Tüten",
     "translation": "plastic bag","urdu": "تھیلی",
     "category": "Nouns",
@@ -2458,6 +2765,7 @@ export const A1_NOUNS = [
   {
     "id": 308,
     "word": "Uhr",
+    "article": "der",
     "plural": "Uhren",
     "translation": "clock / watch","urdu": "گھڑی",
     "category": "Nouns",
@@ -2466,6 +2774,7 @@ export const A1_NOUNS = [
   {
     "id": 309,
     "word": "Unterricht",
+    "article": "der",
     "plural": "Unterricht",
     "translation": "lesson / instruction","urdu": "تدریس / سبق",
     "category": "Nouns",
@@ -2474,6 +2783,7 @@ export const A1_NOUNS = [
   {
     "id": 310,
     "word": "Urlaub",
+    "article": "der",
     "plural": "Urlaube",
     "translation": "vacation / holiday","urdu": "چھٹیاں",
     "category": "Nouns",
@@ -2482,6 +2792,7 @@ export const A1_NOUNS = [
   {
     "id": 311,
     "word": "Vater",
+    "article": "der",
     "plural": "Väter",
     "translation": "father","urdu": "والد",
     "category": "Nouns",
@@ -2490,6 +2801,7 @@ export const A1_NOUNS = [
   {
     "id": 312,
     "word": "Verein",
+    "article": "die",
     "plural": "Vereine",
     "translation": "club / association","urdu": "انجمن / کلب",
     "category": "Nouns",
@@ -2498,6 +2810,7 @@ export const A1_NOUNS = [
   {
     "id": 313,
     "word": "Verkehr",
+    "article": "der",
     "plural": "Verkehr",
     "translation": "traffic","urdu": "ٹریفک",
     "category": "Nouns",
@@ -2506,6 +2819,7 @@ export const A1_NOUNS = [
   {
     "id": 314,
     "word": "Vorname",
+    "article": "der",
     "plural": "Vornamen",
     "translation": "first name","urdu": "پہلا نام",
     "category": "Nouns",
@@ -2514,6 +2828,7 @@ export const A1_NOUNS = [
   {
     "id": 315,
     "word": "Vorsicht",
+    "article": "der",
     "plural": "Vorsicht",
     "translation": "caution / watch out","urdu": "احتیاط",
     "category": "Nouns",
@@ -2522,6 +2837,7 @@ export const A1_NOUNS = [
   {
     "id": 316,
     "word": "Wasser",
+    "article": "das",
     "plural": "Wasser",
     "translation": "water","urdu": "پانی",
     "category": "Nouns",
@@ -2530,6 +2846,7 @@ export const A1_NOUNS = [
   {
     "id": 317,
     "word": "Wind",
+    "article": "der",
     "plural": "Winde",
     "translation": "wind","urdu": "ہوا",
     "category": "Nouns",
@@ -2538,6 +2855,7 @@ export const A1_NOUNS = [
   {
     "id": 318,
     "word": "Winter",
+    "article": "der",
     "plural": "Winter",
     "translation": "winter","urdu": "سردی / موسم سرما",
     "category": "Nouns",
@@ -2546,6 +2864,7 @@ export const A1_NOUNS = [
   {
     "id": 319,
     "word": "Woche",
+    "article": "der",
     "plural": "Wochen",
     "translation": "week","urdu": "ہفتہ",
     "category": "Nouns",
@@ -2554,6 +2873,7 @@ export const A1_NOUNS = [
   {
     "id": 320,
     "word": "Wohnung",
+    "article": "die",
     "plural": "Wohnungen",
     "translation": "flat / apartment","urdu": "فلیٹ",
     "category": "Nouns",
@@ -2562,6 +2882,7 @@ export const A1_NOUNS = [
   {
     "id": 321,
     "word": "Zeit",
+    "article": "der",
     "plural": "Zeiten",
     "translation": "time","urdu": "وقت",
     "category": "Nouns",
@@ -2570,6 +2891,7 @@ export const A1_NOUNS = [
   {
     "id": 322,
     "word": "Zeitung",
+    "article": "die",
     "plural": "Zeitungen",
     "translation": "newspaper","urdu": "اخبار",
     "category": "Nouns",
@@ -2578,6 +2900,7 @@ export const A1_NOUNS = [
   {
     "id": 323,
     "word": "Zug",
+    "article": "der",
     "plural": "Züge",
     "translation": "train","urdu": "ٹرین",
     "category": "Nouns",
@@ -2586,6 +2909,7 @@ export const A1_NOUNS = [
   {
     "id": 324,
     "word": "Montag",
+    "article": "der",
     "plural": "",
     "translation": "Monday","urdu": "پیر",
     "category": "Nouns",
@@ -2594,6 +2918,7 @@ export const A1_NOUNS = [
   {
     "id": 325,
     "word": "Dienstag",
+    "article": "der",
     "plural": "",
     "translation": "Tuesday","urdu": "منگل",
     "category": "Nouns",
@@ -2602,6 +2927,7 @@ export const A1_NOUNS = [
   {
     "id": 326,
     "word": "Mittwoch",
+    "article": "der",
     "plural": "",
     "translation": "Wednesday","urdu": "بدھ",
     "category": "Nouns",
@@ -2610,6 +2936,7 @@ export const A1_NOUNS = [
   {
     "id": 327,
     "word": "Donnerstag",
+    "article": "der",
     "plural": "",
     "translation": "Thursday","urdu": "جمعرات",
     "category": "Nouns",
@@ -2618,6 +2945,7 @@ export const A1_NOUNS = [
   {
     "id": 328,
     "word": "Freitag",
+    "article": "der",
     "plural": "",
     "translation": "Friday","urdu": "جمعہ",
     "category": "Nouns",
@@ -2626,6 +2954,7 @@ export const A1_NOUNS = [
   {
     "id": 329,
     "word": "Samstag",
+    "article": "der",
     "plural": "",
     "translation": "Saturday","urdu": "ہفتہ",
     "category": "Nouns",
@@ -2634,6 +2963,7 @@ export const A1_NOUNS = [
   {
     "id": 330,
     "word": "Sonntag",
+    "article": "der",
     "plural": "",
     "translation": "Sunday","urdu": "اتوار",
     "category": "Nouns",
@@ -2642,6 +2972,7 @@ export const A1_NOUNS = [
   {
     "id": 331,
     "word": "Januar",
+    "article": "der",
     "plural": "",
     "translation": "January","urdu": "جنوری",
     "category": "Nouns",
@@ -2650,6 +2981,7 @@ export const A1_NOUNS = [
   {
     "id": 332,
     "word": "Februar",
+    "article": "der",
     "plural": "",
     "translation": "February","urdu": "فروری",
     "category": "Nouns",
@@ -2658,6 +2990,7 @@ export const A1_NOUNS = [
   {
     "id": 333,
     "word": "März",
+    "article": "der",
     "plural": "",
     "translation": "March","urdu": "مارچ",
     "category": "Nouns",
@@ -2666,6 +2999,7 @@ export const A1_NOUNS = [
   {
     "id": 334,
     "word": "April",
+    "article": "der",
     "plural": "",
     "translation": "April","urdu": "اپریل",
     "category": "Nouns",
@@ -2674,6 +3008,7 @@ export const A1_NOUNS = [
   {
     "id": 335,
     "word": "Mai",
+    "article": "der",
     "plural": "",
     "translation": "May","urdu": "مئی",
     "category": "Nouns",
@@ -2682,6 +3017,7 @@ export const A1_NOUNS = [
   {
     "id": 336,
     "word": "Juni",
+    "article": "der",
     "plural": "",
     "translation": "June","urdu": "جون",
     "category": "Nouns",
@@ -2690,6 +3026,7 @@ export const A1_NOUNS = [
   {
     "id": 337,
     "word": "Juli",
+    "article": "der",
     "plural": "",
     "translation": "July","urdu": "جولائی",
     "category": "Nouns",
@@ -2698,6 +3035,7 @@ export const A1_NOUNS = [
   {
     "id": 338,
     "word": "August",
+    "article": "der",
     "plural": "",
     "translation": "August","urdu": "اگست",
     "category": "Nouns",
@@ -2706,6 +3044,7 @@ export const A1_NOUNS = [
   {
     "id": 339,
     "word": "September",
+    "article": "der",
     "plural": "",
     "translation": "September","urdu": "ستمبر",
     "category": "Nouns",
@@ -2714,6 +3053,7 @@ export const A1_NOUNS = [
   {
     "id": 340,
     "word": "Oktober",
+    "article": "der",
     "plural": "",
     "translation": "October","urdu": "اکتوبر",
     "category": "Nouns",
@@ -2722,6 +3062,7 @@ export const A1_NOUNS = [
   {
     "id": 341,
     "word": "November",
+    "article": "der",
     "plural": "",
     "translation": "November","urdu": "نومبر",
     "category": "Nouns",
@@ -2730,6 +3071,7 @@ export const A1_NOUNS = [
   {
     "id": 342,
     "word": "Dezember",
+    "article": "der",
     "plural": "",
     "translation": "December","urdu": "دسمبر",
     "category": "Nouns",
@@ -2738,6 +3080,7 @@ export const A1_NOUNS = [
   {
     "id": 343,
     "word": "Finger",
+    "article": "der",
     "plural": "Finger",
     "translation": "finger","urdu": "انگلی",
     "category": "Nouns",
@@ -2746,6 +3089,7 @@ export const A1_NOUNS = [
   {
     "id": 344,
     "word": "Zahn",
+    "article": "der",
     "plural": "Zähne",
     "translation": "tooth","urdu": "دانت",
     "category": "Nouns",
@@ -2754,6 +3098,7 @@ export const A1_NOUNS = [
   {
     "id": 345,
     "word": "Rücken",
+    "article": "der",
     "plural": "Rücken",
     "translation": "back","urdu": "کمر",
     "category": "Nouns",
@@ -2762,6 +3107,7 @@ export const A1_NOUNS = [
   {
     "id": 346,
     "word": "Hals",
+    "article": "der",
     "plural": "Hälse",
     "translation": "neck","urdu": "گردن",
     "category": "Nouns",
@@ -2770,6 +3116,7 @@ export const A1_NOUNS = [
   {
     "id": 347,
     "word": "Ohr",
+    "article": "der",
     "plural": "Ohren",
     "translation": "ear","urdu": "کان",
     "category": "Nouns",
@@ -2778,6 +3125,7 @@ export const A1_NOUNS = [
   {
     "id": 348,
     "word": "Nase",
+    "article": "der",
     "plural": "Nasen",
     "translation": "nose","urdu": "ناک",
     "category": "Nouns",
@@ -2786,6 +3134,7 @@ export const A1_NOUNS = [
   {
     "id": 349,
     "word": "Gesicht",
+    "article": "der",
     "plural": "Gesichter",
     "translation": "face","urdu": "چہرہ",
     "category": "Nouns",
@@ -2794,6 +3143,7 @@ export const A1_NOUNS = [
   {
     "id": 350,
     "word": "Hose",
+    "article": "der",
     "plural": "Hosen",
     "translation": "trousers","urdu": "پتلون",
     "category": "Nouns",
@@ -2802,6 +3152,7 @@ export const A1_NOUNS = [
   {
     "id": 351,
     "word": "Hemd",
+    "article": "das",
     "plural": "Hemden",
     "translation": "shirt","urdu": "قمیض",
     "category": "Nouns",
@@ -2810,6 +3161,7 @@ export const A1_NOUNS = [
   {
     "id": 352,
     "word": "Schuhe",
+    "article": "der",
     "plural": "Schuhe",
     "translation": "shoes","urdu": "جوتے",
     "category": "Nouns",
@@ -2818,6 +3170,7 @@ export const A1_NOUNS = [
   {
     "id": 353,
     "word": "Mantel",
+    "article": "der",
     "plural": "Mäntel",
     "translation": "coat","urdu": "کوٹ",
     "category": "Nouns",
@@ -2826,6 +3179,7 @@ export const A1_NOUNS = [
   {
     "id": 354,
     "word": "Kleid",
+    "article": "das",
     "plural": "Kleider",
     "translation": "dress","urdu": "لباس",
     "category": "Nouns",
@@ -2834,6 +3188,7 @@ export const A1_NOUNS = [
   {
     "id": 355,
     "word": "Rock",
+    "article": "der",
     "plural": "Röcke",
     "translation": "skirt","urdu": "اسکرٹ",
     "category": "Nouns",
@@ -2842,6 +3197,7 @@ export const A1_NOUNS = [
   {
     "id": 356,
     "word": "Frühling",
+    "article": "der",
     "plural": "",
     "translation": "spring","urdu": "موسم بہار",
     "category": "Nouns",
@@ -2850,6 +3206,7 @@ export const A1_NOUNS = [
   {
     "id": 357,
     "word": "Sommer",
+    "article": "der",
     "plural": "",
     "translation": "summer","urdu": "موسم گرما",
     "category": "Nouns",
@@ -2858,6 +3215,7 @@ export const A1_NOUNS = [
   {
     "id": 358,
     "word": "Herbst",
+    "article": "der",
     "plural": "",
     "translation": "autumn","urdu": "خزاں",
     "category": "Nouns",
@@ -2866,6 +3224,7 @@ export const A1_NOUNS = [
   {
     "id": 359,
     "word": "Käse",
+    "article": "der",
     "plural": "",
     "translation": "cheese","urdu": "پنیر",
     "category": "Nouns",
@@ -2874,6 +3233,7 @@ export const A1_NOUNS = [
   {
     "id": 360,
     "word": "Wurst",
+    "article": "der",
     "plural": "Würste",
     "translation": "sausage","urdu": "کباب / سوسیج",
     "category": "Nouns",
@@ -2882,6 +3242,7 @@ export const A1_NOUNS = [
   {
     "id": 361,
     "word": "Nudeln",
+    "article": "der",
     "plural": "Nudeln",
     "translation": "noodles","urdu": "نوڈلز",
     "category": "Nouns",
@@ -2890,6 +3251,7 @@ export const A1_NOUNS = [
   {
     "id": 362,
     "word": "Suppe",
+    "article": "die",
     "plural": "Suppen",
     "translation": "soup","urdu": "سوپ",
     "category": "Nouns",
@@ -2898,6 +3260,7 @@ export const A1_NOUNS = [
   {
     "id": 363,
     "word": "Messer",
+    "article": "der",
     "plural": "Messer",
     "translation": "knife","urdu": "چھری",
     "category": "Nouns",
@@ -2906,6 +3269,7 @@ export const A1_NOUNS = [
   {
     "id": 364,
     "word": "Gabel",
+    "article": "der",
     "plural": "Gabeln",
     "translation": "fork","urdu": "کانٹا",
     "category": "Nouns",
@@ -2914,6 +3278,7 @@ export const A1_NOUNS = [
   {
     "id": 365,
     "word": "Löffel",
+    "article": "der",
     "plural": "Löffel",
     "translation": "spoon","urdu": "چمچ",
     "category": "Nouns",
@@ -2922,6 +3287,7 @@ export const A1_NOUNS = [
   {
     "id": 366,
     "word": "Teller",
+    "article": "der",
     "plural": "Teller",
     "translation": "plate","urdu": "پلیٹ",
     "category": "Nouns",
@@ -2930,6 +3296,7 @@ export const A1_NOUNS = [
   {
     "id": 367,
     "word": "Tasse",
+    "article": "der",
     "plural": "Tassen",
     "translation": "cup","urdu": "پیالی / کپ",
     "category": "Nouns",
@@ -2938,6 +3305,7 @@ export const A1_NOUNS = [
   {
     "id": 368,
     "word": "Cent",
+    "article": "der",
     "plural": "Cent",
     "translation": "cent","urdu": "سینٹ",
     "category": "Nouns",
