@@ -82,9 +82,9 @@ export const A1_IRREGULAR_VERBS = [
   {
     "id": 11,
     "word": "ausziehen (sich)",
-    "translation": "to undress / move out",
+    "translation": "to get undressed",
     "principalParts": "ausziehen - zog aus - ausgezogen",
-    "conjugation": "ich ziehe mich aus\ndu ziehst dich aus\ner/sie/es zieht sich\naus\nwir ziehen uns aus\nihr zieht euch aus\nSie/sie ziehen sich\naus\nundressed\nundressed",
+    "conjugation": "ich ziehe mich aus\ndu ziehst dich aus\ner/sie/es zieht sich aus\nwir ziehen uns aus\nihr zieht euch aus\nSie/sie ziehen sich aus",
     "category": "Irregular Verbs",
     "level": "A1", "urdu": "کپڑے اتارنا / مکان بدلنا" },
   {
@@ -132,7 +132,7 @@ export const A1_IRREGULAR_VERBS = [
     "word": "dürfen",
     "translation": "to be allowed to",
     "principalParts": "dürfen - durfte - gedurft",
-    "conjugation": "ich darf\ndu darfst\ner/sie/es darf\nwir dürfen\nihr dürft\nSie/sie dürfen\nto\nto",
+    "conjugation": "ich darf\ndu darfst\ner/sie/es darf\nwir dürfen\nihr dürft\nSie/sie dürfen",
     "category": "Irregular Verbs",
     "level": "A1", "urdu": "اجازت ہونا" },
   {
@@ -211,8 +211,8 @@ export const A1_IRREGULAR_VERBS = [
     "id": 27,
     "word": "gefallen",
     "translation": "to please / like",
-    "principalParts": "gefallen - gefiel - gefallen es gefällt mir",
-    "conjugation": "es gefällt dir\nes gefällt ihm/ihr\nes gefällt uns\nes gefällt euch\nes gefällt Ihnen/ihnen",
+    "principalParts": "gefallen - gefiel - gefallen",
+    "conjugation": "es gefällt mir\nes gefällt dir\nes gefällt ihm/ihr\nes gefällt uns\nes gefällt euch\nes gefällt Ihnen/ihnen",
     "category": "Irregular Verbs",
     "level": "A1", "urdu": "پسند آنا" },
   {
@@ -428,7 +428,7 @@ export const A1_IRREGULAR_VERBS = [
     "word": "sollen",
     "translation": "should",
     "principalParts": "sollen - sollte - gesollt",
-    "conjugation": "ich soll\ndu sollst\ner/sie/es soll\nwir sollen\nihr sollt\nSie/sie sollen\nto\nto",
+    "conjugation": "ich soll\ndu sollst\ner/sie/es soll\nwir sollen\nihr sollt\nSie/sie sollen",
     "category": "Irregular Verbs",
     "level": "A1", "urdu": "چاہیے" },
   {

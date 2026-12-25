@@ -100,7 +100,7 @@ export const A1_REGULAR_VERBS = [
     "word": "benutzen",
     "translation": "to use",
     "principalParts": "benutzen - benutzte - benutzt",
-    "conjugation": "ich benutze\ndu benutzst\ner/sie/es benutzt\nwir benutzen\nihr benutzt\nSie/sie benutzen",
+    "conjugation": "ich benutze\ndu benutzt\ner/sie/es benutzt\nwir benutzen\nihr benutzt\nSie/sie benutzen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "استعمال کرنا" },
   {
@@ -228,7 +228,7 @@ export const A1_REGULAR_VERBS = [
     "word": "feiern",
     "translation": "to celebrate",
     "principalParts": "feiern - feierte - gefeiert",
-    "conjugation": "ich feie\ndu feist\ner/sie/es feit\nwir feien\nihr feit\nSie/sie feien",
+    "conjugation": "ich feiere\ndu feierst\ner/sie/es feiert\nwir feiern\nihr feiert\nSie/sie feiern",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "جشن منانا" },
   {
@@ -252,7 +252,7 @@ export const A1_REGULAR_VERBS = [
     "word": "sich freuen",
     "translation": "to be happy / look forward to",
     "principalParts": "sich freuen - freute - gefreut",
-    "conjugation": "ich sich freue\ndu sich freust\ner/sie/es sich freut\nwir sich freuen\nihr sich freut\nSie/sie sich freuen",
+    "conjugation": "ich freue mich\ndu freust dich\ner/sie/es freut sich\nwir freuen uns\nihr freut euch\nSie/sie freuen sich",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "خوش ہونا" },
   {
@@ -324,7 +324,7 @@ export const A1_REGULAR_VERBS = [
     "word": "kennenlernen",
     "translation": "to get to know",
     "principalParts": "kennenlernen - lernte kennen - kennengelernt",
-    "conjugation": "ich kennenlerne\ndu kennenlernst\ner/sie/es\nkennenlernt\nwir kennenlernen\nihr kennenlernt\nSie/sie\nkennenlernen",
+    "conjugation": "ich lerne kennen\ndu lernst kennen\ner/sie/es lernt kennen\nwir lernen kennen\nihr lernt kennen\nSie/sie lernen kennen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "جان پہچان کرنا" },
   {
@@ -356,7 +356,7 @@ export const A1_REGULAR_VERBS = [
     "word": "sich kümmern",
     "translation": "to take care of",
     "principalParts": "sich kümmern - kümmerte - gekümmert",
-    "conjugation": "ich sich kümme\ndu sich kümmst\ner/sie/es sich kümmt\nwir sich kümmen\nihr sich kümmt\nSie/sie sich kümmen",
+    "conjugation": "ich kümmere mich\ndu kümmerst dich\ner/sie/es kümmert sich\nwir kümmern uns\nihr kümmert euch\nSie/sie kümmern sich",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "دیکھ بھال کرنا" },
   {
@@ -452,7 +452,7 @@ export const A1_REGULAR_VERBS = [
     "word": "reisen",
     "translation": "to travel",
     "principalParts": "reisen - reiste - gereist",
-    "conjugation": "ich reise\ndu reisst\ner/sie/es reist\nwir reisen\nihr reist\nSie/sie reisen",
+    "conjugation": "ich reise\ndu reist\ner/sie/es reist\nwir reisen\nihr reist\nSie/sie reisen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "سفر کرنا" },
   {
@@ -524,7 +524,7 @@ export const A1_REGULAR_VERBS = [
     "word": "tanzen",
     "translation": "to dance",
     "principalParts": "tanzen - tanzte - getanzt",
-    "conjugation": "ich tanze\ndu tanzst\ner/sie/es tanzt\nwir tanzen\nihr tanzt\nSie/sie tanzen",
+    "conjugation": "ich tanze\ndu tanzt\ner/sie/es tanzt\nwir tanzen\nihr tanzt\nSie/sie tanzen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "ناچنا" },
   {
@@ -572,7 +572,7 @@ export const A1_REGULAR_VERBS = [
     "word": "verpassen",
     "translation": "to miss (bus/train)",
     "principalParts": "verpassen - verpasste - verpasst",
-    "conjugation": "ich verpasse\ndu verpassst\ner/sie/es verpasst\nwir verpassen\nihr verpasst\nSie/sie verpassen",
+    "conjugation": "ich verpasse\ndu verpasst\ner/sie/es verpasst\nwir verpassen\nihr verpasst\nSie/sie verpassen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "چھوٹ جانا (گاڑی وغیرہ)" },
   {
@@ -588,7 +588,7 @@ export const A1_REGULAR_VERBS = [
     "word": "wandern",
     "translation": "to hike",
     "principalParts": "wandern - wanderte - gewandert",
-    "conjugation": "ich wande\ndu wandest\ner/sie/es wandet\nwir wanden\nihr wandet\nSie/sie wanden",
+    "conjugation": "ich wandere\ndu wanderst\ner/sie/es wandert\nwir wandern\nihr wandert\nSie/sie wandern",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "پیدل سفر کرنا (پہاڑوں میں)" },
   {
@@ -652,7 +652,7 @@ export const A1_REGULAR_VERBS = [
     "word": "putzen",
     "translation": "to clean",
     "principalParts": "putzen - putzte - geputzt",
-    "conjugation": "ich putze\ndu putzst\ner/sie/es putzt\nwir putzen\nihr putzt\nSie/sie putzen",
+    "conjugation": "ich putze\ndu putzt\ner/sie/es putzt\nwir putzen\nihr putzt\nSie/sie putzen",
     "category": "Regular Verbs",
     "level": "A1", "urdu": "صاف کرنا" },
   {
