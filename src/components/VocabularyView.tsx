@@ -403,7 +403,7 @@ export default function VocabularyView({
                             <div className="flex flex-col gap-1.5 ml-8">
                               {((item as VocabItem).principalParts || (item as any).konjugationen)?.split(/\s*-\s*|\s*,\s*/)
                                 .map((p: string) => p.trim())
-                                .filter((p: string) => p !== item.word)
+                                .filter((p: string, i: number) => i !== 0)
                                 .map((part: string, i: number) => (
                                 <div key={i} className="flex items-center gap-1.5">
                                   <button 

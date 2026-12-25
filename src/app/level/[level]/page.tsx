@@ -129,7 +129,7 @@ export default function LevelPage() {
           const otherForms = rawForms
             ? rawForms.split(/\s*-\s*|\s*,\s*/)
                 .map((p: any) => p.trim())
-                .filter((p: any) => p && p !== item.word)
+                .filter((p: any, i: number) => i !== 0 && p)
             : [];
           
           let wortHtml = `<strong>${item.word}</strong>`;
