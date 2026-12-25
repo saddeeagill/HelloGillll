@@ -341,9 +341,17 @@ export default function LevelPage() {
                       }}
                       className={`w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm ${showGeneralVocabQuiz ? 'bg-black text-white' : 'bg-white border-2 border-gray-200 text-black hover:border-black'}`}
                     >
-                      Vokabular-Quiz
+                      Test 1
                     </button>
-                    <button 
+                    <a
+                      href="https://a1-vocabulary-test-1-7g4m.adaptablefrost5.chatgpt.site/test-2.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm bg-white border-2 border-gray-200 text-black hover:border-black text-center block"
+                    >
+                      Test 2
+                    </a>
+                    <button
                       onClick={handleVocabPrint}
                       disabled={isPrinting}
                       className={`w-full py-2 text-black border border-gray-200 font-bold rounded-xl shadow-sm transition-all text-xs flex justify-center items-center gap-2 ${isPrinting ? 'bg-gray-200 opacity-70 cursor-not-allowed' : 'bg-gray-100 hover:bg-gray-200'}`}
