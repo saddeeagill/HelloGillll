@@ -12,14 +12,14 @@ interface Question {
 const QUIZ_QUESTIONS: Question[] = [
   { id: 1, text: "Maria kommt aus Portugal.", isTrue: true },
   { id: 2, text: "Die Person ist neu in der Schweiz.", isTrue: true },
-  { id: 3, text: "Die Person schreibt eine kleine Liste.", isTrue: false },
-  { id: 4, text: "Maria und Lisa trinken Tee zusammen.", isTrue: false },
+  { id: 3, text: "Die Person schreibt eine kleine Liste.", isTrue: true },
+  { id: 4, text: "Maria und Lisa trinken Tee zusammen.", isTrue: true },
   { id: 5, text: "Marias Hund heisst Müller.", isTrue: false },
   { id: 6, text: "Lisa hat eine Tochter.", isTrue: false },
   { id: 7, text: "Marias Eltern wohnen in Bern.", isTrue: false },
   { id: 8, text: "Pedro ist der Vater von Maria.", isTrue: false },
   { id: 9, text: "Maria wohnt in Zürich.", isTrue: false },
-  { id: 10, text: "Maria ist eine Hausfrau.", isTrue: false },
+  { id: 10, text: "Maria ist eine Hausfrau.", isTrue: true },
 ];
 
 const QUIZ_QUESTIONS_L3: Question[] = [
