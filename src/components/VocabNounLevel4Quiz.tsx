@@ -7,18 +7,19 @@ interface Question {
   id: string;
   enWord: string;
   exactGerman: string;
+  alsoCorrect?: string; // synonym taught in the A1 vocabulary
 }
 
 const POOL: Question[] = [
   { id: '1', enWord: "corner", exactGerman: "Ecke" },
-  { id: '2', enWord: "room", exactGerman: "Zimmer" },
+  { id: '2', enWord: "room", exactGerman: "Zimmer", alsoCorrect: "Raum" },
   { id: '3', enWord: "mouth", exactGerman: "Mund" },
   { id: '4', enWord: "coffee", exactGerman: "Kaffee" },
   { id: '5', enWord: "text", exactGerman: "Text" },
   { id: '6', enWord: "furniture", exactGerman: "Möbel" },
   { id: '7', enWord: "table", exactGerman: "Tisch" },
   { id: '8', enWord: "bank", exactGerman: "Bank" },
-  { id: '9', enWord: "apartment", exactGerman: "Wohnung" },
+  { id: '9', enWord: "apartment", exactGerman: "Wohnung", alsoCorrect: "Apartment" },
   { id: '10', enWord: "trip", exactGerman: "Reise" }
 ];
 
@@ -102,7 +103,8 @@ export default function VocabNounLevel4Quiz({ onBack, selectedLangCode }: VocabN
     const currentQ = questions[currentIndex];
     
     // STRICT SPELLING: Case sensitive matching for German nouns
-    const correct = userInput.trim() === currentQ.exactGerman;
+    const answer = userInput.trim();
+    const correct = answer === currentQ.exactGerman || answer === currentQ.alsoCorrect;
     
     setIsCorrect(correct);
     setShowFeedback(true);

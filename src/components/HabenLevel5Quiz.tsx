@@ -146,6 +146,9 @@ export default function HabenLevel5Quiz({ onBack }: { onBack: (passed?: boolean)
             <span>
               {selectedLangCode === 'en' ? currentQ.text : <TranslateText text={currentQ.text} targetLang={selectedLangCode} source="en" />}
               {' '}______
+              {selectedLangCode !== 'en' && (
+                <span className="block mt-2 text-lg font-medium text-gray-500">{currentQ.text}</span>
+              )}
             </span>
           </div>
 

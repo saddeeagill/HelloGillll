@@ -5,18 +5,26 @@ interface Question {
   id: string;
   text: string;
   answer: string;
+  alsoCorrect?: string; // noun has the same singular and plural form
 }
 
-const POOL = [
+const isAnswerCorrect = (q: Question, input: string) => {
+  const normalized = input.trim().toLowerCase();
+  return normalized === q.answer || normalized === q.alsoCorrect;
+};
+
+const solution = (q: Question) => (q.alsoCorrect ? `${q.answer} / ${q.alsoCorrect}` : q.answer);
+
+const POOL: Omit<Question, 'id'>[] = [
   { text: 'Auto ___ klein, aber schnell.', answer: 'ist' },
   { text: 'Kinder ___ müde und hungrig.', answer: 'sind' },
-  { text: 'Lehrer ___ freundlich und nett.', answer: 'ist' },
+  { text: 'Lehrer ___ freundlich und nett.', answer: 'ist', alsoCorrect: 'sind' },
   { text: 'Hund ___ schwarz und jung.', answer: 'ist' },
   { text: 'Freunde ___ Zeit und Lust.', answer: 'haben' },
   { text: 'Bus ___ voll, aber sauber.', answer: 'ist' },
   { text: 'Mutter ___ Tasche und Handy.', answer: 'hat' },
-  { text: 'Zimmer ___ gross, aber dunkel.', answer: 'ist' },
-  { text: 'Schüler ___ Pause oder Unterricht.', answer: 'haben' },
+  { text: 'Zimmer ___ gross, aber dunkel.', answer: 'ist', alsoCorrect: 'sind' },
+  { text: 'Schüler ___ Pause oder Unterricht.', answer: 'haben', alsoCorrect: 'hat' },
   { text: 'Restaurant ___ offen und warm.', answer: 'ist' },
 ];
 
@@ -24,8 +32,7 @@ function generateQuestions(): Question[] {
   const shuffled = [...POOL].sort(() => 0.5 - Math.random());
   return shuffled.map((q, i) => ({
     id: `q_${i}_${Date.now()}`,
-    text: q.text,
-    answer: q.answer
+    ...q
   }));
 }
 
@@ -81,9 +88,7 @@ export default function NounLevel4Quiz({ onBack, selectedLangCode }: NounLevel4Q
     if (!userAnswer.trim()) return;
 
     const currentQ = questions[currentIndex];
-    const normalizedUser = userAnswer.trim().toLowerCase();
-    const normalizedCorrect = currentQ.answer.toLowerCase();
-    const correct = normalizedUser === normalizedCorrect;
+    const correct = isAnswerCorrect(currentQ, userAnswer);
 
     setIsCorrect(correct);
     setShowFeedback(true);
@@ -136,7 +141,7 @@ export default function NounLevel4Quiz({ onBack, selectedLangCode }: NounLevel4Q
           <div className="space-y-6">
             {questions.map((q, index) => {
               const ans = userAnswersList[index] || "";
-              const isAnsCorrect = ans.trim().toLowerCase() === q.answer.toLowerCase();
+              const isAnsCorrect = isAnswerCorrect(q, ans);
 
               return (
                 <div key={q.id} className="bg-white border-2 border-gray-100 rounded-2xl p-6 shadow-sm">
@@ -150,7 +155,7 @@ export default function NounLevel4Quiz({ onBack, selectedLangCode }: NounLevel4Q
                     {!isAnsCorrect && (
                       <div className="text-lg">
                         <span className="font-medium text-gray-500">Richtige Antwort: </span>
-                        <span className="font-bold text-black">{q.answer}</span>
+                        <span className="font-bold text-black">{solution(q)}</span>
                       </div>
                     )}
                   </div>
@@ -216,7 +221,7 @@ export default function NounLevel4Quiz({ onBack, selectedLangCode }: NounLevel4Q
               {showFeedback && !isCorrect && (
                 <div className="mt-6 p-4 bg-red-50 border-2 border-red-100 rounded-xl text-center">
                   <span className="block text-sm font-bold text-red-400 uppercase tracking-widest mb-1">Richtige Antwort</span>
-                  <span className="text-2xl font-black text-red-600">{currentQ.answer}</span>
+                  <span className="text-2xl font-black text-red-600">{solution(currentQ)}</span>
                 </div>
               )}
               {showFeedback && isCorrect && (
