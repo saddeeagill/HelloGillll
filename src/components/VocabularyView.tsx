@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { VOCABULARY } from "../data/vocabulary";
 import { SUPPORTED_LANGUAGES } from "../data/languages";
+import { nounForTranslation, primarySpelling } from "../utils/spelling";
 import TranslateText from "./TranslateText";
 import NounLevel1Quiz from "./NounLevel1Quiz";
 import VocabNounLevel2Quiz from "./VocabNounLevel2Quiz";
@@ -122,7 +123,7 @@ export default function VocabularyView({
   const playAudio = (word: string) => {
     if ("speechSynthesis" in window) {
       window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(word);
+      const utterance = new SpeechSynthesisUtterance(primarySpelling(word));
       utterance.lang = "de-DE";
       window.speechSynthesis.speak(utterance);
     } else {
@@ -513,7 +514,7 @@ export default function VocabularyView({
                               {(item as any).urdu}
                             </span>
                           ) : (
-                            <TranslateText text={(item as any).article ? `${(item as any).article} ${item.word}` : item.word} targetLang={selectedLangCode} />
+                            <TranslateText text={nounForTranslation(item.word, (item as any).article)} targetLang={selectedLangCode} />
                           )}
                         </td>
                       )}

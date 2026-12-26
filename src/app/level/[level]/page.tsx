@@ -11,6 +11,7 @@ import Logo from '@/components/Logo';
 
 import { SUPPORTED_LANGUAGES } from '@/data/languages';
 import { VOCABULARY } from '@/data/vocabulary';
+import { nounForTranslation } from '@/utils/spelling';
 import { translateBatch } from '@/utils/translate';
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -90,7 +91,7 @@ export default function LevelPage() {
         nativeTranslations = filteredWords.map((item: any) => item.urdu || item.translation);
       } else {
         const textsToTranslate = filteredWords.map((item: any) =>
-          isNoun && item.article ? `${item.article} ${item.word}` : item.translation
+          isNoun && item.article ? nounForTranslation(item.word, item.article) : item.translation
         );
         nativeTranslations = await translateBatch(textsToTranslate, selectedLangCode);
       }
