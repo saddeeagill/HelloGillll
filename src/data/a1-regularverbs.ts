@@ -235,7 +235,7 @@ export const A1_REGULAR_VERBS = [
   {
     "id": 30,
     "word": "fehlen",
-    "translation": "to be missing / absent",
+    "translation": "to be missing / absent / lack",
     "principalParts": "fehlen - fehlte - gefehlt",
     "conjugation": "ich fehle\ndu fehlst\ner/sie/es fehlt\nwir fehlen\nihr fehlt\nSie/sie fehlen",
     "category": "Regular Verbs",

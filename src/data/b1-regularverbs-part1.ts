@@ -1074,7 +1074,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "begegnen",
     ihr: "begegnet",
     sie_Sie: "begegnen",
-    translation: "to meet / encounter",
+    translation: "to encounter / meet",
     urdu: "سامنا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -1389,7 +1389,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "bewirken",
     ihr: "bewirkt",
     sie_Sie: "bewirken",
-    translation: "to effect",
+    translation: "to cause / bring about",
     urdu: "اثر",
     category: 'Regular Verbs',
     level: 'B1'
@@ -1813,7 +1813,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "prägen ein",
     ihr: "prägt ein",
     sie_Sie: "prägen ein",
-    translation: "to memorize",
+    translation: "to imprint / impress upon",
     urdu: "حفظ کرنا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -1828,7 +1828,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "räumen ein",
     ihr: "räumt ein",
     sie_Sie: "räumen ein",
-    translation: "to accommodate",
+    translation: "to concede / grant / put away",
     urdu: "ایڈجسٹ کرنے کے لئے",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2023,7 +2023,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "entfernen",
     ihr: "entfernt",
     sie_Sie: "entfernen",
-    translation: "to remove / delete / distance",
+    translation: "to remove",
     urdu: "ہٹانا / حذف کرنا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2203,7 +2203,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "erhoffen",
     ihr: "erhofft",
     sie_Sie: "erhoffen",
-    translation: "to hope",
+    translation: "to hope for",
     urdu: "امید",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2233,7 +2233,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "erinnern",
     ihr: "erinnert",
     sie_Sie: "erinnern",
-    translation: "to remind / remember",
+    translation: "to remind",
     urdu: "یاد کرنا / یاد دالنا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2638,7 +2638,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "fehlen",
     ihr: "fehlt",
     sie_Sie: "fehlen",
-    translation: "to miss",
+    translation: "to be missing / absent / lack",
     urdu: "کمی ہونا / غائب ہونا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2683,7 +2683,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "stellen fest",
     ihr: "stellt fest",
     sie_Sie: "stellen fest",
-    translation: "to notice",
+    translation: "to determine / establish / notice",
     urdu: "نوٹس",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2824,6 +2824,8 @@ export const B1_REGULAR_VERBS_PART1 = [
     category: 'Regular Verbs',
     level: 'B1'
   },
+  { id: 492, word: "schaffen", principalParts: "schaffen - schaffte - geschafft", conjugation: "ich schaffe\ndu schaffst\ner/sie/es schafft\nwir schaffen\nihr schafft\nSie/sie schaffen", translation: "to manage / accomplish", urdu: "پیدا کرنا / مکمل کرنا / انتظام کرنا", category: "Regular Verbs", level: "B1" },
+  { id: 491, word: "kennenlernen", principalParts: "kennenlernen - lernte kennen - kennengelernt", conjugation: "ich lerne kennen\ndu lernst kennen\ner/sie/es lernt kennen\nwir lernen kennen\nihr lernt kennen\nSie/sie lernen kennen", translation: "to get to know / become acquainted", urdu: "مالقات کرنا / جاننا", category: "Regular Verbs", level: "B1" },
   {
     id: 193,
     word: "vergolden",
@@ -2849,7 +2851,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "gönnen",
     ihr: "gönnt",
     sie_Sie: "gönnen",
-    translation: "to treat",
+    translation: "to grant / treat someone to",
     urdu: "عالج",
     category: 'Regular Verbs',
     level: 'B1'
@@ -2894,7 +2896,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "führen heran",
     ihr: "führt heran",
     sie_Sie: "führen heran",
-    translation: "to bring",
+    translation: "to introduce / lead towards",
     urdu: "النا",
     category: 'Regular Verbs',
     level: 'B1'
@@ -3104,7 +3106,7 @@ export const B1_REGULAR_VERBS_PART1 = [
     wir: "irren uns",
     ihr: "irrt euch",
     sie_Sie: "irren sich",
-    translation: "to be mistaken / to err",
+    translation: "to be mistaken / err",
     urdu: "غلطی",
     category: 'Regular Verbs',
     level: 'B1'
@@ -3742,9 +3744,9 @@ export const B1_REGULAR_VERBS_PART1 = [
   },
   { id: 488, word: "nachzählen", translation: "to recount / count again", urdu: "گننا دوبارہ", category: "Regular Verbs", level: "B1", principalParts: "nachzählen - zählte nach - nachgezählt", conjugation: "ich zähle nach\ndu zählst nach\ner/sie/es zählt nach\nwir zählen nach\nihr zählt nach\nSie/sie zählen nach" },
   { id: 487, word: "nachschauen", translation: "to check / look up / verify", urdu: "/  تصدیق / دیکھنا / کرنا چیک کرنا", category: "Regular Verbs", level: "B1", principalParts: "nachschauen - schaute nach - nachgeschaut", conjugation: "ich schaue nach\ndu schaust nach\ner/sie/es schaut nach\nwir schauen nach\nihr schaut nach\nSie/sie schauen nach" },
-  { id: 486, word: "nachreichen", translation: "to submit later / furnish / later", urdu: "بعد میں جمع کرنا / دینا", category: "Regular Verbs", level: "B1", principalParts: "nachreichen - reichte nach - nachgereicht", conjugation: "ich reiche nach\ndu reichst nach\ner/sie/es reicht nach\nwir reichen nach\nihr reicht nach\nSie/sie reichen nach" },
+  { id: 486, word: "nachreichen", translation: "to submit later", urdu: "بعد میں جمع کرنا / دینا", category: "Regular Verbs", level: "B1", principalParts: "nachreichen - reichte nach - nachgereicht", conjugation: "ich reiche nach\ndu reichst nach\ner/sie/es reicht nach\nwir reichen nach\nihr reicht nach\nSie/sie reichen nach" },
   { id: 485, word: "nachmachen", translation: "to imitate / copy / replicate", urdu: "/  کرنا نقل", category: "Regular Verbs", level: "B1", principalParts: "nachmachen - machte nach - nachgemacht", conjugation: "ich mache nach\ndu machst nach\ner/sie/es macht nach\nwir machen nach\nihr macht nach\nSie/sie machen nach" },
-  { id: 484, word: "nachholen", translation: "to make up / catch up / fetch later", urdu: "پورا کرنا / پکڑنا", category: "Regular Verbs", level: "B1", principalParts: "nachholen - holte nach - nachgeholt", conjugation: "ich hole nach\ndu holst nach\ner/sie/es holt nach\nwir holen nach\nihr holt nach\nSie/sie holen nach" },
+  { id: 484, word: "nachholen", translation: "to make up / catch up", urdu: "پورا کرنا / پکڑنا", category: "Regular Verbs", level: "B1", principalParts: "nachholen - holte nach - nachgeholt", conjugation: "ich hole nach\ndu holst nach\ner/sie/es holt nach\nwir holen nach\nihr holt nach\nSie/sie holen nach" },
   {
     id: 255,
     word: "nagen",

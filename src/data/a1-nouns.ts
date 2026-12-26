@@ -634,7 +634,7 @@ export const A1_NOUNS = [
     "word": "CD",
     "article": "die",
     "plural": "CDs",
-    "translation": "cd","urdu": "سی ڈی",
+    "translation": "CD","urdu": "سی ڈی",
     "category": "Nouns",
     "level": "A1"
   },
@@ -1974,7 +1974,7 @@ export const A1_NOUNS = [
     "id": 221,
     "word": "Mitte",
     "article": "die",
-    "plural": "Mitten",
+    "plural": "-",
     "translation": "middle","urdu": "درمیان",
     "category": "Nouns",
     "level": "A1"
@@ -2541,8 +2541,8 @@ export const A1_NOUNS = [
     "id": 285,
     "word": "Stock / Stockwerk",
     "article": "der",
-    "plural": "Stockwerke",
-    "translation": "floor / storey","urdu": "منزل (عمارت کی)",
+    "plural": "Stöcke / Stockwerke",
+    "translation": "stick / floor / storey","urdu": "منزل (عمارت کی)",
     "category": "Nouns",
     "level": "A1"
   },
@@ -2892,7 +2892,7 @@ export const A1_NOUNS = [
     "id": 324,
     "word": "Montag",
     "article": "der",
-    "plural": "",
+    "plural": "Montage",
     "translation": "Monday","urdu": "پیر",
     "category": "Nouns",
     "level": "A1"
@@ -2901,7 +2901,7 @@ export const A1_NOUNS = [
     "id": 325,
     "word": "Dienstag",
     "article": "der",
-    "plural": "",
+    "plural": "Dienstage",
     "translation": "Tuesday","urdu": "منگل",
     "category": "Nouns",
     "level": "A1"
@@ -2910,7 +2910,7 @@ export const A1_NOUNS = [
     "id": 326,
     "word": "Mittwoch",
     "article": "der",
-    "plural": "",
+    "plural": "Mittwoche",
     "translation": "Wednesday","urdu": "بدھ",
     "category": "Nouns",
     "level": "A1"
@@ -2919,7 +2919,7 @@ export const A1_NOUNS = [
     "id": 327,
     "word": "Donnerstag",
     "article": "der",
-    "plural": "",
+    "plural": "Donnerstage",
     "translation": "Thursday","urdu": "جمعرات",
     "category": "Nouns",
     "level": "A1"
@@ -2928,7 +2928,7 @@ export const A1_NOUNS = [
     "id": 328,
     "word": "Freitag",
     "article": "der",
-    "plural": "",
+    "plural": "Freitage",
     "translation": "Friday","urdu": "جمعہ",
     "category": "Nouns",
     "level": "A1"
@@ -2937,7 +2937,7 @@ export const A1_NOUNS = [
     "id": 329,
     "word": "Samstag",
     "article": "der",
-    "plural": "",
+    "plural": "Samstage",
     "translation": "Saturday","urdu": "ہفتہ",
     "category": "Nouns",
     "level": "A1"
@@ -2946,7 +2946,7 @@ export const A1_NOUNS = [
     "id": 330,
     "word": "Sonntag",
     "article": "der",
-    "plural": "",
+    "plural": "Sonntage",
     "translation": "Sunday","urdu": "اتوار",
     "category": "Nouns",
     "level": "A1"
@@ -3171,7 +3171,7 @@ export const A1_NOUNS = [
     "id": 356,
     "word": "Frühling",
     "article": "der",
-    "plural": "",
+    "plural": "Frühlinge",
     "translation": "spring","urdu": "موسم بہار",
     "category": "Nouns",
     "level": "A1"
@@ -3180,7 +3180,7 @@ export const A1_NOUNS = [
     "id": 357,
     "word": "Sommer",
     "article": "der",
-    "plural": "",
+    "plural": "Sommer",
     "translation": "summer","urdu": "موسم گرما",
     "category": "Nouns",
     "level": "A1"
@@ -3189,7 +3189,7 @@ export const A1_NOUNS = [
     "id": 358,
     "word": "Herbst",
     "article": "der",
-    "plural": "",
+    "plural": "Herbste",
     "translation": "autumn","urdu": "خزاں",
     "category": "Nouns",
     "level": "A1"

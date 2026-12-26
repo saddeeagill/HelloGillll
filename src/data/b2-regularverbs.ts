@@ -12,7 +12,7 @@ export const B2_REGULAR_VERBS = [
   { 
     id: 2, 
     word: "beseelen", 
-    translation: "to animated", 
+    translation: "to animate / inspire", 
     urdu: "متحرک", 
     category: 'Regular Verbs', 
     level: 'B2', 
@@ -58,5 +58,6 @@ export const B2_REGULAR_VERBS = [
     level: 'B2', 
     principalParts: "vereinbart, vereinbarte, hat vereinbart", 
     conjugation: "ich vereinbare\ndu vereinbarst\ner/sie/es vereinbart\nwir vereinbaren\nihr vereinbart\nsie/Sie vereinbaren" 
-  }
+  },
+  { id: 7, word: "verschaffen", principalParts: "verschaffen - verschaffte - verschafft", conjugation: "ich verschaffe\ndu verschaffst\ner/sie/es verschafft\nwir verschaffen\nihr verschafft\nsie/Sie verschaffen", translation: "to provide", urdu: "فراہم کریں", category: "Regular Verbs", level: "B2" }
 ];

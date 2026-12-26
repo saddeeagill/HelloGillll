@@ -243,7 +243,7 @@ export const A1_IRREGULAR_VERBS = [
   {
     "id": 32,
     "word": "heißen / heissen",
-    "translation": "to be called / to mean",
+    "translation": "to be called / mean",
     "principalParts": "heißen - hieß / hiess - geheißen / geheissen",
     "conjugation": "ich heiße / heisse\ndu heißt / heisst\ner/sie/es heißt / heisst\nwir heißen / heissen\nihr heißt / heisst\nSie/sie heißen / heissen",
     "category": "Irregular Verbs",
@@ -363,7 +363,7 @@ export const A1_IRREGULAR_VERBS = [
   {
     "id": 48,
     "word": "schließen / schliessen",
-    "translation": "to close / lock",
+    "translation": "to close / shut / lock",
     "principalParts": "schließen - schloss - geschlossen",
     "conjugation": "ich schließe / schliesse\ndu schließt / schliesst\ner/sie/es schließt / schliesst\nwir schließen / schliessen\nihr schließt / schliesst\nSie/sie schließen / schliessen",
     "category": "Irregular Verbs",
@@ -539,7 +539,7 @@ export const A1_IRREGULAR_VERBS = [
   {
     "id": 71,
     "word": "tragen",
-    "translation": "to wear / carry",
+    "translation": "to carry / wear",
     "principalParts": "tragen - trug - getragen",
     "conjugation": "ich trage\ndu trägst\ner/sie/es trägt\nwir tragen\nihr tragt\nSie/sie tragen",
     "category": "Irregular Verbs",
