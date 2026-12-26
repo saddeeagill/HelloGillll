@@ -1,29 +1,33 @@
+import { cleanTranslation, SourceLang } from './wordTranslation';
+
 export const CACHE: Record<string, string> = {};
 const queueMap: Record<string, { text: string; resolve: (val: string) => void }[]> = {};
 const timeoutMap: Record<string, any> = {};
 
-export function translateText(text: string, targetLang: string): Promise<string> {
+export function translateText(text: string, targetLang: string, source: SourceLang = 'de'): Promise<string> {
   if (targetLang === 'en' || targetLang === 'de') return Promise.resolve(text);
   
-  const cacheKey = `${targetLang}:${text}`;
+  const cacheKey = `${source}:${targetLang}:${text}`;
   if (CACHE[cacheKey]) return Promise.resolve(CACHE[cacheKey]);
 
   return new Promise((resolve) => {
-    if (!queueMap[targetLang]) queueMap[targetLang] = [];
-    queueMap[targetLang].push({ text, resolve });
+    const queueKey = `${source}:${targetLang}`;
+    if (!queueMap[queueKey]) queueMap[queueKey] = [];
+    queueMap[queueKey].push({ text, resolve });
     
-    if (!timeoutMap[targetLang]) {
-      timeoutMap[targetLang] = setTimeout(() => {
-        processQueue(targetLang);
+    if (!timeoutMap[queueKey]) {
+      timeoutMap[queueKey] = setTimeout(() => {
+        processQueue(targetLang, source);
       }, 100);
     }
   });
 }
 
-async function processQueue(targetLang: string) {
-  timeoutMap[targetLang] = null;
-  const currentQueue = [...queueMap[targetLang]];
-  queueMap[targetLang] = [];
+async function processQueue(targetLang: string, source: SourceLang) {
+  const queueKey = `${source}:${targetLang}`;
+  timeoutMap[queueKey] = null;
+  const currentQueue = [...queueMap[queueKey]];
+  queueMap[queueKey] = [];
   
   if (currentQueue.length === 0) return;
 
@@ -40,7 +44,7 @@ async function processQueue(targetLang: string) {
       const res = await fetch('/api/translate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: combinedWithNewlines, targetLang }),
+        body: JSON.stringify({ text: combinedWithNewlines, targetLang, sourceLang: source }),
       });
       
       if (!res.ok) throw new Error("Network response was not ok");
@@ -49,14 +53,14 @@ async function processQueue(targetLang: string) {
       const translatedLines = data.translatedLines;
       
       chunk.forEach((item, index) => {
-        const translated = translatedLines[index]?.trim() || item.text;
-        CACHE[`${targetLang}:${item.text}`] = translated;
+        const translated = cleanTranslation(translatedLines[index] || item.text, { text: item.text, source });
+        CACHE[`${source}:${targetLang}:${item.text}`] = translated;
         item.resolve(translated);
       });
     } catch (error) {
       console.error("Translation error", error);
       // Fallback to original text on error
-      chunk.forEach(item => item.resolve(item.text));
+      chunk.forEach(item => item.resolve(cleanTranslation(item.text, { text: item.text, source })));
     }
 
     // Add a small delay between requests to avoid rate limits
@@ -71,7 +75,7 @@ async function processQueue(targetLang: string) {
  * Uses the shared CACHE first (words already shown on screen are instantly resolved),
  * then fetches all remaining misses in large parallel chunks with no inter-chunk delay.
  */
-export async function translateBatch(texts: string[], targetLang: string): Promise<string[]> {
+export async function translateBatch(texts: string[], targetLang: string, source: SourceLang = 'de'): Promise<string[]> {
   if (targetLang === 'en' || targetLang === 'de') return texts;
 
   const results: string[] = new Array(texts.length);
@@ -79,7 +83,7 @@ export async function translateBatch(texts: string[], targetLang: string): Promi
 
   // Step 1: resolve from cache synchronously — instant for already-viewed words
   texts.forEach((text, i) => {
-    const cacheKey = `${targetLang}:${text}`;
+    const cacheKey = `${source}:${targetLang}:${text}`;
     if (CACHE[cacheKey]) {
       results[i] = CACHE[cacheKey];
     } else {
@@ -104,7 +108,7 @@ export async function translateBatch(texts: string[], targetLang: string): Promi
           const res = await fetch('/api/translate', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ text: chunkTexts.join('\n'), targetLang }),
+            body: JSON.stringify({ text: chunkTexts.join('\n'), targetLang, sourceLang: source }),
           });
 
           if (!res.ok) throw new Error('Network response was not ok');
@@ -113,13 +117,13 @@ export async function translateBatch(texts: string[], targetLang: string): Promi
           const translatedLines: string[] = data.translatedLines || [];
 
           chunkIndices.forEach((originalIdx, chunkPos) => {
-            const translated = translatedLines[chunkPos]?.trim() || texts[originalIdx];
-            CACHE[`${targetLang}:${texts[originalIdx]}`] = translated;
+            const translated = cleanTranslation(translatedLines[chunkPos] || texts[originalIdx], { text: texts[originalIdx], source });
+            CACHE[`${source}:${targetLang}:${texts[originalIdx]}`] = translated;
             results[originalIdx] = translated;
           });
         } catch {
           chunkIndices.forEach((idx) => {
-            results[idx] = texts[idx];
+            results[idx] = cleanTranslation(texts[idx], { text: texts[idx], source });
           });
         }
       })());

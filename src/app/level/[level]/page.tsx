@@ -11,7 +11,7 @@ import Logo from '@/components/Logo';
 
 import { SUPPORTED_LANGUAGES } from '@/data/languages';
 import { VOCABULARY } from '@/data/vocabulary';
-import { nounForTranslation } from '@/utils/spelling';
+import { vocabRequest } from '@/utils/wordTranslation';
 import { translateBatch } from '@/utils/translate';
 
 const CATEGORY_LABELS: Record<string, string> = {
@@ -90,10 +90,8 @@ export default function LevelPage() {
       } else if (selectedLangCode === 'ur') {
         nativeTranslations = filteredWords.map((item: any) => item.urdu || item.translation);
       } else {
-        const textsToTranslate = filteredWords.map((item: any) =>
-          isNoun && item.article ? nounForTranslation(item.word, item.article) : item.translation
-        );
-        nativeTranslations = await translateBatch(textsToTranslate, selectedLangCode);
+        const textsToTranslate = filteredWords.map((item: any) => vocabRequest(item).text);
+        nativeTranslations = await translateBatch(textsToTranslate, selectedLangCode, isNoun ? 'de' : 'en');
       }
 
       const rows = filteredWords.map((item: any, i) => {

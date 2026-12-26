@@ -144,7 +144,7 @@ export default function SeinLevel5Quiz({ onBack }: { onBack: (passed?: boolean) 
         <form onSubmit={handleSubmit} className="flex flex-col gap-6">
           <div className="flex items-center gap-4 text-3xl font-black text-black">
             <span>
-              {selectedLangCode === 'en' ? currentQ.text : <TranslateText text={currentQ.text} targetLang={selectedLangCode} />}
+              {selectedLangCode === 'en' ? currentQ.text : <TranslateText text={currentQ.text} targetLang={selectedLangCode} source="en" />}
               {' '}______
             </span>
           </div>

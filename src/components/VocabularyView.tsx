@@ -3,7 +3,8 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { VOCABULARY } from "../data/vocabulary";
 import { SUPPORTED_LANGUAGES } from "../data/languages";
-import { nounForTranslation, primarySpelling } from "../utils/spelling";
+import { primarySpelling } from "../utils/spelling";
+import { vocabRequest } from "../utils/wordTranslation";
 import TranslateText from "./TranslateText";
 import NounLevel1Quiz from "./NounLevel1Quiz";
 import VocabNounLevel2Quiz from "./VocabNounLevel2Quiz";
@@ -514,7 +515,7 @@ export default function VocabularyView({
                               {(item as any).urdu}
                             </span>
                           ) : (
-                            <TranslateText text={nounForTranslation(item.word, (item as any).article)} targetLang={selectedLangCode} />
+                            <TranslateText {...vocabRequest(item as any)} targetLang={selectedLangCode} />
                           )}
                         </td>
                       )}

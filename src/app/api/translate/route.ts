@@ -3,13 +3,13 @@ import { NextResponse } from 'next/server';
 // Server-side in-memory translation cache (persists across requests)
 const SERVER_CACHE = new Map<string, string>();
 
-async function fetchFromGoogle(text: string, targetLang: string): Promise<string[] | null> {
+async function fetchFromGoogle(text: string, targetLang: string, sourceLang: 'de' | 'en'): Promise<string[] | null> {
   const clients = ['gtx', 'dict-chrome-ex'];
 
   for (let attempt = 0; attempt < 3; attempt++) {
     const client = clients[attempt % clients.length];
     try {
-      const url = `https://translate.googleapis.com/translate_a/single?client=${client}&sl=de&tl=${targetLang}&dt=t&q=${encodeURIComponent(text)}`;
+      const url = `https://translate.googleapis.com/translate_a/single?client=${client}&sl=${sourceLang}&tl=${targetLang}&dt=t&q=${encodeURIComponent(text)}`;
       const response = await fetch(url, {
         headers: {
           'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)',
@@ -36,7 +36,8 @@ async function fetchFromGoogle(text: string, targetLang: string): Promise<string
 
 export async function POST(request: Request) {
   try {
-    const { text, targetLang } = await request.json();
+    const { text, targetLang, sourceLang: requestedSource } = await request.json();
+    const sourceLang = requestedSource === 'en' ? 'en' : 'de';
 
     if (!text || !targetLang) {
       return NextResponse.json({ error: 'Missing text or targetLang' }, { status: 400 });
@@ -50,7 +51,7 @@ export async function POST(request: Request) {
     // Step 1: Check server cache
     for (let i = 0; i < lines.length; i++) {
       const line = lines[i];
-      const key = `${targetLang}:${line.trim()}`;
+      const key = `${sourceLang}:${targetLang}:${line.trim()}`;
       if (SERVER_CACHE.has(key)) {
         results[i] = SERVER_CACHE.get(key)!;
       } else {
@@ -61,12 +62,12 @@ export async function POST(request: Request) {
 
     // Step 2: Fetch any missing translations from Google Translate
     if (uncachedLines.length > 0) {
-      const translated = await fetchFromGoogle(uncachedLines.join('\n'), targetLang);
+      const translated = await fetchFromGoogle(uncachedLines.join('\n'), targetLang, sourceLang);
 
       if (translated) {
         uncachedIndices.forEach((origIdx, pos) => {
           const transLine = translated[pos]?.trim() || lines[origIdx];
-          const key = `${targetLang}:${lines[origIdx].trim()}`;
+          const key = `${sourceLang}:${targetLang}:${lines[origIdx].trim()}`;
           SERVER_CACHE.set(key, transLine);
           results[origIdx] = transLine;
         });

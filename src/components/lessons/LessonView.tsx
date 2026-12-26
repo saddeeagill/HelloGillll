@@ -10,6 +10,7 @@ import { renderHighlightedText } from "@/utils/highlight";
 import { SUPPORTED_LANGUAGES } from "@/data/languages";
 import TranslateText from "../TranslateText";
 import { translateText } from "@/utils/translate";
+import { nounRequest } from "@/utils/wordTranslation";
 
 const getTopicNouns = (topic: { content: string; nomenIds?: number[] }, nomenList?: any[]) => {
   if (!nomenList) return [];
@@ -151,7 +152,7 @@ export default function LessonView({ lessonId }: { lessonId: string }) {
       const translationMap: Record<number, string> = {};
       if (selectedLangCode !== 'en' && selectedLangCode !== 'de') {
         const promises = Array.from(allNounsToPrint).map(async (nomen) => {
-          const tr = await translateText(nomen.article ? `${nomen.article} ${nomen.singular}` : nomen.singular, selectedLangCode);
+          const tr = await translateText(nounRequest(nomen.singular, nomen.english, nomen.article).text, selectedLangCode);
           translationMap[nomen.id] = tr;
         });
         await Promise.all(promises);
@@ -373,7 +374,7 @@ export default function LessonView({ lessonId }: { lessonId: string }) {
                             <td className="py-2 px-3 text-black">{nomen.plural}</td>
                             <td className="py-2 px-3 text-black font-medium">{nomen.english}</td>
                             <td className="py-2 px-3 text-black font-medium">
-                              {selectedLangCode === 'en' ? nomen.english : <TranslateText text={nomen.article ? `${nomen.article} ${nomen.singular}` : nomen.singular} targetLang={selectedLangCode} />}
+                              {selectedLangCode === 'en' ? nomen.english : <TranslateText {...nounRequest(nomen.singular, nomen.english, nomen.article)} targetLang={selectedLangCode} />}
                             </td>
                           </tr>
                         ))}
@@ -416,7 +417,7 @@ export default function LessonView({ lessonId }: { lessonId: string }) {
                             <td className="py-2 px-3 text-black">{nomen.plural}</td>
                             <td className="py-2 px-3 text-black font-medium">{nomen.english}</td>
                             <td className="py-2 px-3 text-black font-medium">
-                              {selectedLangCode === 'en' ? nomen.english : <TranslateText text={nomen.article ? `${nomen.article} ${nomen.singular}` : nomen.singular} targetLang={selectedLangCode} />}
+                              {selectedLangCode === 'en' ? nomen.english : <TranslateText {...nounRequest(nomen.singular, nomen.english, nomen.article)} targetLang={selectedLangCode} />}
                             </td>
                           </tr>
                         ))}

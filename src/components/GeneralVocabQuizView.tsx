@@ -3,14 +3,15 @@
 import React, { useState, useEffect } from "react";
 import { VOCABULARY } from "../data/vocabulary";
 import { translateText } from "../utils/translate";
+import { vocabRequest } from "../utils/wordTranslation";
 
 interface Question {
   id: string;
   category: string;
   germanWord: string;
   englishTranslation: string;
-  correctAnswer: string;
-  distractors: string[];
+  correctWord: any;
+  distractorWords: any[];
 }
 
 interface GeneralVocabQuizViewProps {
@@ -95,8 +96,8 @@ export default function GeneralVocabQuizView({ level = "A1", selectedLangCode, o
       let chosenDistractorPool = sameCatDistractors.length >= 10 ? sameCatDistractors : distractorPool;
       
       // Get unique English translations to prevent identical English distractors
-      const uniqueTranslations = Array.from(new Set(chosenDistractorPool.map(w => w.translation)));
-      const shuffledDistractors = uniqueTranslations.sort(() => 0.5 - Math.random());
+      const uniqueWords = Array.from(new Map(chosenDistractorPool.map(w => [w.translation, w])).values());
+      const shuffledDistractors = uniqueWords.sort(() => 0.5 - Math.random());
       
       // Take up to 10 distractors so that we have options if some translate to duplicate values in target language
       const selectedDistractors = shuffledDistractors.slice(0, 10);
@@ -106,8 +107,8 @@ export default function GeneralVocabQuizView({ level = "A1", selectedLangCode, o
         category: word.category,
         germanWord: word.word,
         englishTranslation: word.translation,
-        correctAnswer: word.translation,
-        distractors: selectedDistractors
+        correctWord: word,
+        distractorWords: selectedDistractors
       };
     });
 
@@ -128,14 +129,19 @@ export default function GeneralVocabQuizView({ level = "A1", selectedLangCode, o
     const fetchTranslations = async () => {
       setIsLoadingTranslations(true);
       const currentQ = questions[currentIndex];
+      const translateWord = (word: any) => {
+        if (selectedLangCode === 'en') return Promise.resolve<string>(word.translation);
+        const { text, source } = vocabRequest(word);
+        return translateText(text, selectedLangCode, source);
+      };
       
       try {
         // Translate correct answer
-        const translatedCorrect = await translateText(currentQ.correctAnswer, selectedLangCode);
+        const translatedCorrect = await translateWord(currentQ.correctWord);
         
         // Translate distractors
         const translatedDistractors = await Promise.all(
-          currentQ.distractors.map(d => translateText(d, selectedLangCode))
+          currentQ.distractorWords.map(translateWord)
         );
 
         if (isMounted) {

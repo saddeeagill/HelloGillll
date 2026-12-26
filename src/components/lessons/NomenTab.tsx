@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { Lesson } from "@/data/lessons";
 import { SUPPORTED_LANGUAGES } from "@/data/languages";
 import TranslateText from "../TranslateText";
+import { nounRequest } from "@/utils/wordTranslation";
 
 
 
@@ -129,7 +130,7 @@ export default function NomenTab({
                         {item.english}
                       </span>
                     ) : (
-                      <TranslateText text={item.article ? `${item.article} ${item.singular}` : item.singular} targetLang={selectedLangCode} />
+                      <TranslateText {...nounRequest(item.singular, item.english, item.article)} targetLang={selectedLangCode} />
                     )}
                   </td>
                 </tr>
