@@ -87,7 +87,7 @@ export const A1_IRREGULAR_VERBS = [
     "principalParts": "sich ausziehen - zog sich aus - sich ausgezogen",
     "conjugation": "ich ziehe mich aus\ndu ziehst dich aus\ner/sie/es zieht sich aus\nwir ziehen uns aus\nihr zieht euch aus\nSie/sie ziehen sich aus",
     "category": "Irregular Verbs",
-    "level": "A1", "urdu": "کپڑے اتارنا / مکان بدلنا" },
+    "level": "A1", "urdu": "کپڑے اتارنا" },
   {
     "id": 12,
     "word": "beginnen",

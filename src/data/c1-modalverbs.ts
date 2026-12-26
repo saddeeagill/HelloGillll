@@ -17,7 +17,7 @@ export const C1_MODAL_VERBS: VocabItem[] = [
     principalParts: "müssen - musste - gemusst", 
     conjugation: "ich muss\ndu musst\ner/sie/es muss\nwir müssen\nihr müsst\nsie/Sie müssen", 
     translation: "must / to have to", 
-    urdu: "ہوگا کرنا / چاہیے", 
+    urdu: "ضروری ہونا / لازمی ہونا", 
     category: 'Modal Verbs', 
     level: 'C1' 
   },
@@ -27,7 +27,7 @@ export const C1_MODAL_VERBS: VocabItem[] = [
     principalParts: "dürfen - durfte - gedurft", 
     conjugation: "ich darf\ndu darfst\ner/sie/es darf\nwir dürfen\nihr dürft\nsie/Sie dürfen", 
     translation: "may / to be allowed to", 
-    urdu: "ہونا اجازت", 
+    urdu: "اجازت ہونا", 
     category: 'Modal Verbs', 
     level: 'C1' 
   },
@@ -37,7 +37,7 @@ export const C1_MODAL_VERBS: VocabItem[] = [
     principalParts: "sollen - sollte - gesollt", 
     conjugation: "ich soll\ndu sollst\ner/sie/es soll\nwir sollen\nihr sollt\nsie/Sie sollen", 
     translation: "should / to be supposed to", 
-    urdu: "چاہیے", 
+    urdu: "چاہیے ہونا", 
     category: 'Modal Verbs', 
     level: 'C1' 
   },
@@ -57,7 +57,7 @@ export const C1_MODAL_VERBS: VocabItem[] = [
     principalParts: "mögen - mochte - gemocht", 
     conjugation: "ich mag\ndu magst\ner/sie/es mag\nwir mögen\nihr mögt\nsie/Sie mögen", 
     translation: "like / to like", 
-    urdu: "کرنا پسند", 
+    urdu: "پسند کرنا", 
     category: 'Modal Verbs', 
     level: 'C1' 
   },

@@ -50,11 +50,11 @@ async function processQueue(targetLang: string, source: SourceLang) {
       if (!res.ok) throw new Error("Network response was not ok");
       
       const data = await res.json();
-      const translatedLines = data.translatedLines;
+      const translatedLines: (string | null)[] = data.translatedLines;
       
       chunk.forEach((item, index) => {
         const translated = cleanTranslation(translatedLines[index] || item.text, { text: item.text, source });
-        CACHE[`${source}:${targetLang}:${item.text}`] = translated;
+        if (translatedLines[index]) CACHE[`${source}:${targetLang}:${item.text}`] = translated;
         item.resolve(translated);
       });
     } catch (error) {
@@ -114,11 +114,11 @@ export async function translateBatch(texts: string[], targetLang: string, source
           if (!res.ok) throw new Error('Network response was not ok');
 
           const data = await res.json();
-          const translatedLines: string[] = data.translatedLines || [];
+          const translatedLines: (string | null)[] = data.translatedLines || [];
 
           chunkIndices.forEach((originalIdx, chunkPos) => {
             const translated = cleanTranslation(translatedLines[chunkPos] || texts[originalIdx], { text: texts[originalIdx], source });
-            CACHE[`${source}:${targetLang}:${texts[originalIdx]}`] = translated;
+            if (translatedLines[chunkPos]) CACHE[`${source}:${targetLang}:${texts[originalIdx]}`] = translated;
             results[originalIdx] = translated;
           });
         } catch {

@@ -40,7 +40,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "parodiert",
     sie_Sie: "parodieren",
     translation: "to parody",
-    urdu: "پیروڈی",
+    urdu: "پیروڈی کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -100,7 +100,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "perfektioniert",
     sie_Sie: "perfektionieren",
     translation: "to perfect",
-    urdu: "کامل",
+    urdu: "کامل بنانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -145,7 +145,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "plagt",
     sie_Sie: "plagen",
     translation: "to torment / plague",
-    urdu: "طاعون",
+    urdu: "ستانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -175,7 +175,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "prägt",
     sie_Sie: "prägen",
     translation: "to imprint",
-    urdu: "امپرنٹ",
+    urdu: "نقش کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -235,7 +235,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "prüft",
     sie_Sie: "prüfen",
     translation: "to check / test / examine",
-    urdu: "جانچنا / کرنا چیک",
+    urdu: "جانچنا / چیک کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -250,7 +250,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "publiziert",
     sie_Sie: "publizieren",
     translation: "to publish",
-    urdu: "شائع کریں",
+    urdu: "شائع کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -295,7 +295,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "qualifiziert",
     sie_Sie: "qualifizieren",
     translation: "to qualify",
-    urdu: "اہل",
+    urdu: "اہل بنانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -310,7 +310,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "quietscht",
     sie_Sie: "quietschen",
     translation: "to squeak",
-    urdu: "چیخ",
+    urdu: "چرچرانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -325,7 +325,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "randaliert",
     sie_Sie: "randalieren",
     translation: "to riot",
-    urdu: "فساد",
+    urdu: "ہنگامہ کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -385,7 +385,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "realisiert",
     sie_Sie: "realisieren",
     translation: "to realize",
-    urdu: "احساس",
+    urdu: "احساس ہونا / عملی جامہ پہنانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -415,7 +415,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "redet",
     sie_Sie: "reden",
     translation: "to talk",
-    urdu: "بات",
+    urdu: "بات کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -475,7 +475,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "regt",
     sie_Sie: "regen",
     translation: "to stir / move",
-    urdu: "بارش",
+    urdu: "ہلنا / حرکت کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -505,7 +505,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "reguliert",
     sie_Sie: "regulieren",
     translation: "to regulate",
-    urdu: "ریگولیٹ",
+    urdu: "منظم کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -565,7 +565,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "reizt",
     sie_Sie: "reizen",
     translation: "to irritate / excite / tempt",
-    urdu: "چھیڑنا / متوجہ کرنا / خراب کرنا",
+    urdu: "چھیڑنا / لبھانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -580,7 +580,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "reklamiert",
     sie_Sie: "reklamieren",
     translation: "to complain / claim / protest",
-    urdu: "شکایت کرنا / دعوی کرنا",
+    urdu: "شکایت درج کرانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -625,7 +625,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "respektiert",
     sie_Sie: "respektieren",
     translation: "to respect",
-    urdu: "عزت کرنا / وقار دینا",
+    urdu: "احترام کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -640,7 +640,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "restauriert",
     sie_Sie: "restaurieren",
     translation: "to restore",
-    urdu: "بحال کریں",
+    urdu: "بحال کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -655,7 +655,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "revolutioniert",
     sie_Sie: "revolutionieren",
     translation: "to revolutionize",
-    urdu: "انقالب",
+    urdu: "انقلاب لانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -685,7 +685,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "berichtigt",
     sie_Sie: "berichtigen",
     translation: "to correct",
-    urdu: "درست",
+    urdu: "درست کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -700,7 +700,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "riskiert",
     sie_Sie: "riskieren",
     translation: "to risk",
-    urdu: "خطرہ مول لینا / رسک کرنا",
+    urdu: "خطرہ مول لینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -715,7 +715,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "rudert",
     sie_Sie: "rudern",
     translation: "to row",
-    urdu: "روئنگ",
+    urdu: "کشتی چلانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -730,7 +730,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "ruht",
     sie_Sie: "ruhen",
     translation: "to rest",
-    urdu: "آرام",
+    urdu: "آرام کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -805,7 +805,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schaut",
     sie_Sie: "schauen",
     translation: "to look / watch / see",
-    urdu: "کرنا نگاہ / دیکھنا",
+    urdu: "نگاہ کرنا / دیکھنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -820,7 +820,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "scheitert",
     sie_Sie: "scheitern",
     translation: "to fail",
-    urdu: "ناکام",
+    urdu: "ناکام ہونا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -835,7 +835,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schenkt",
     sie_Sie: "schenken",
     translation: "to gift / give as present",
-    urdu: "دینا تحفہ",
+    urdu: "تحفہ دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -850,7 +850,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schildert",
     sie_Sie: "schildern",
     translation: "to describe",
-    urdu: "بیان کریں",
+    urdu: "بیان کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -865,11 +865,11 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schlüpft",
     sie_Sie: "schlüpfen",
     translation: "to slip / creep in / slide",
-    urdu: "پرچی",
+    urdu: "پھسل کر نکلنا / گھسنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
-  { id: 489, word: "schmecken", translation: "to taste / savor", urdu: "لینا ذائقہ", category: "Regular Verbs", level: "B1", principalParts: "schmecken - schmeckte - geschmeckt", conjugation: "ich schmecke\ndu schmeckst\ner/sie/es schmeckt\nwir schmecken\nihr schmeckt\nSie/sie schmecken" },
+  { id: 489, word: "schmecken", translation: "to taste / savor", urdu: "ذائقہ ہونا / چکھنا", category: "Regular Verbs", level: "B1", principalParts: "schmecken - schmeckte - geschmeckt", conjugation: "ich schmecke\ndu schmeckst\ner/sie/es schmeckt\nwir schmecken\nihr schmeckt\nSie/sie schmecken" },
   {
     id: 330,
     word: "schminken",
@@ -896,7 +896,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schnappt",
     sie_Sie: "schnappen",
     translation: "to grab",
-    urdu: "پکڑو",
+    urdu: "جھپٹ کر پکڑنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -911,7 +911,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "-",
     sie_Sie: "-",
     translation: "to snow / snowing",
-    urdu: "پڑنا برف",
+    urdu: "برف پڑنا",
     category: 'Regular Verbs',
     level: 'B1', conjugation: "es schneit"
   },
@@ -941,7 +941,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "schnupft",
     sie_Sie: "schnupfen",
     translation: "to have a cold / sniffle",
-    urdu: "سونگھنا / ہونا زکام",
+    urdu: "سونگھنا / زکام ہونا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1016,7 +1016,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sehnt euch",
     sie_Sie: "sehnen sich",
     translation: "to long for / yearn",
-    urdu: "کنڈرا",
+    urdu: "ترسنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1031,7 +1031,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "senkt",
     sie_Sie: "senken",
     translation: "to reduce",
-    urdu: "نیچے کرنا / کم کرنا",
+    urdu: "کم کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1061,7 +1061,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "shoppt",
     sie_Sie: "shoppen",
     translation: "to shop",
-    urdu: "خریداری",
+    urdu: "خریداری کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1076,7 +1076,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "ärgert euch",
     sie_Sie: "ärgern sich",
     translation: "to get angry / be annoyed",
-    urdu: "ہونا ناراض / ہونا غصہ",
+    urdu: "ناراض ہونا / غصہ ہونا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1091,7 +1091,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "beschwert euch",
     sie_Sie: "beschweren sich",
     translation: "to complain",
-    urdu: "شکایت",
+    urdu: "شکایت کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1106,7 +1106,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "ereignet euch",
     sie_Sie: "ereignen sich",
     translation: "to happen / occur",
-    urdu: "ہو",
+    urdu: "پیش آنا",
     category: 'Regular Verbs',
     level: 'B1', conjugation: "es ereignet sich"
   },
@@ -1136,7 +1136,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "erkältet euch",
     sie_Sie: "erkälten sich",
     translation: "to catch a cold / get cold",
-    urdu: "ہونا سردی / لگنا نزلہ",
+    urdu: "سردی ہونا / نزلہ لگنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1151,7 +1151,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "erkundigt euch",
     sie_Sie: "erkundigen sich",
     translation: "to inquire / ask / find out",
-    urdu: "پوچھنا / لینا معلومات",
+    urdu: "پوچھنا / معلومات لینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1166,11 +1166,11 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "meldet euch krank",
     sie_Sie: "melden sich krank",
     translation: "to call in sick",
-    urdu: "دینا اطالع کی ہونے بیمار",
+    urdu: "بیمار ہونے کی اطلاع دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
-  { id: 490, word: "verschaffen", translation: "to provide", urdu: "فراہم کریں", category: "Regular Verbs", level: "B1", principalParts: "verschaffen - verschaffte - verschafft", conjugation: "ich verschaffe\ndu verschaffst\ner/sie/es verschafft\nwir verschaffen\nihr verschafft\nSie/sie verschaffen" },
+  { id: 490, word: "verschaffen", translation: "to provide", urdu: "مہیا کرنا", category: "Regular Verbs", level: "B1", principalParts: "verschaffen - verschaffte - verschafft", conjugation: "ich verschaffe\ndu verschaffst\ner/sie/es verschafft\nwir verschaffen\nihr verschafft\nSie/sie verschaffen" },
   {
     id: 352,
     word: "sich verständigen",
@@ -1227,7 +1227,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stellt sicher",
     sie_Sie: "stellen sicher",
     translation: "to ensure",
-    urdu: "یقینی بنائیں",
+    urdu: "یقینی بنانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1272,7 +1272,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "spendet",
     sie_Sie: "spenden",
     translation: "to donate",
-    urdu: "عطیہ",
+    urdu: "عطیہ کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1287,7 +1287,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sperrt",
     sie_Sie: "sperren",
     translation: "to lock out",
-    urdu: "لگا تاال",
+    urdu: "بند کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1317,7 +1317,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "spritzt",
     sie_Sie: "spritzen",
     translation: "to inject / spray",
-    urdu: "انجیکشن",
+    urdu: "انجیکشن لگانا / چھڑکنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1332,7 +1332,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sprüht",
     sie_Sie: "sprühen",
     translation: "to spray",
-    urdu: "سپرے",
+    urdu: "چھڑکنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1347,7 +1347,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "spült",
     sie_Sie: "spülen",
     translation: "to rinse / wash up / flush",
-    urdu: "دھونا / کھوناُ",
+    urdu: "دھونا / کھنگالنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1407,7 +1407,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stärkt",
     sie_Sie: "stärken",
     translation: "to strengthen",
-    urdu: "مضبوط",
+    urdu: "مضبوط کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1437,7 +1437,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "staunt",
     sie_Sie: "staunen",
     translation: "to marvel",
-    urdu: "حیرت",
+    urdu: "حیران ہونا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1497,7 +1497,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "steuert",
     sie_Sie: "steuern",
     translation: "to steer",
-    urdu: "چالنا",
+    urdu: "چلانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1512,7 +1512,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stimmt",
     sie_Sie: "stimmen",
     translation: "to be correct / vote / tune",
-    urdu: "آوازیں",
+    urdu: "درست ہونا / ووٹ دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1527,7 +1527,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sträubt euch",
     sie_Sie: "sträuben sich",
     translation: "to resist / be reluctant",
-    urdu: "مزاحمت",
+    urdu: "مزاحمت کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1572,7 +1572,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stürmt",
     sie_Sie: "stürmen",
     translation: "to storm",
-    urdu: "طوفان",
+    urdu: "دھاوا بولنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1587,7 +1587,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stürzt",
     sie_Sie: "stürzen",
     translation: "to fall / plunge / topple",
-    urdu: "گرنا / گرنا",
+    urdu: "گرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1602,7 +1602,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sucht",
     sie_Sie: "suchen",
     translation: "to search / look for",
-    urdu: "ڈھونڈنا / کرنا تالش",
+    urdu: "ڈھونڈنا / تلاش کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1647,7 +1647,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "tauft",
     sie_Sie: "taufen",
     translation: "to baptize",
-    urdu: "بپتسمہ",
+    urdu: "بپتسمہ دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1677,7 +1677,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "thematisiert",
     sie_Sie: "thematisieren",
     translation: "to address",
-    urdu: "پتہ",
+    urdu: "موضوع بنانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1692,7 +1692,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "tickt",
     sie_Sie: "ticken",
     translation: "to tick",
-    urdu: "ٹک",
+    urdu: "ٹک ٹک کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1767,7 +1767,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "tröstet",
     sie_Sie: "trösten",
     translation: "to console",
-    urdu: "کنسول",
+    urdu: "تسلی دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1782,7 +1782,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "übt",
     sie_Sie: "üben",
     translation: "to practice",
-    urdu: "مشق",
+    urdu: "مشق کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1797,7 +1797,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stimmt überein",
     sie_Sie: "stimmen überein",
     translation: "to agree / match",
-    urdu: "متفق",
+    urdu: "متفق ہونا / مطابقت رکھنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1812,7 +1812,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "überfordert",
     sie_Sie: "überfordern",
     translation: "to overwhelm",
-    urdu: "مغلوب",
+    urdu: "حد سے زیادہ بوجھ ڈالنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1842,7 +1842,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "überschattet",
     sie_Sie: "überschatten",
     translation: "to overshadow",
-    urdu: "سایہ",
+    urdu: "ماند کر دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1857,7 +1857,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "überwacht",
     sie_Sie: "überwachen",
     translation: "to monitor",
-    urdu: "مانیٹر",
+    urdu: "نگرانی کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1872,7 +1872,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "gestaltet um",
     sie_Sie: "gestalten um",
     translation: "to redesign",
-    urdu: "دوبارہ ڈیزائن",
+    urdu: "نئی شکل دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1917,7 +1917,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "unterfordert",
     sie_Sie: "unterfordern",
     translation: "to underchallenge",
-    urdu: "کم چیلنج",
+    urdu: "صلاحیت سے کم کام دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1947,7 +1947,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verankert",
     sie_Sie: "verankern",
     translation: "to anchor",
-    urdu: "لنگر",
+    urdu: "مضبوطی سے جمانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -1992,7 +1992,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verarbeitet",
     sie_Sie: "verarbeiten",
     translation: "to process",
-    urdu: "عمل",
+    urdu: "عمل میں لانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2007,7 +2007,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verärgert",
     sie_Sie: "verärgern",
     translation: "to annoy",
-    urdu: "ناراض",
+    urdu: "ناراض کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2022,7 +2022,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verbaut",
     sie_Sie: "verbauen",
     translation: "to install",
-    urdu: "انسٹال کریں",
+    urdu: "نصب کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2037,7 +2037,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verbreitet",
     sie_Sie: "verbreiten",
     translation: "to spread",
-    urdu: "پھیالؤ",
+    urdu: "پھیلانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2052,7 +2052,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verdächtigt",
     sie_Sie: "verdächtigen",
     translation: "to suspect",
-    urdu: "مشتبہ",
+    urdu: "شک کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2067,7 +2067,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verdrängt",
     sie_Sie: "verdrängen",
     translation: "to push away",
-    urdu: "دھکا دور",
+    urdu: "ہٹا دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2082,7 +2082,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vereint",
     sie_Sie: "vereinen",
     translation: "to unite",
-    urdu: "متحد",
+    urdu: "متحد کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2097,7 +2097,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vererbt",
     sie_Sie: "vererben",
     translation: "to bequeath / pass on by inheritance",
-    urdu: "وراثت",
+    urdu: "وراثت میں دینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2112,7 +2112,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verfolgt",
     sie_Sie: "verfolgen",
     translation: "to track",
-    urdu: "ٹریک",
+    urdu: "پیچھا کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2127,7 +2127,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verfügt",
     sie_Sie: "verfügen",
     translation: "to have",
-    urdu: "ہے",
+    urdu: "پاس ہونا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2142,7 +2142,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vergewissert euch",
     sie_Sie: "vergewissern sich",
     translation: "to make sure",
-    urdu: "بنائیں یقینی",
+    urdu: "یقین کر لینا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2217,7 +2217,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verlangt",
     sie_Sie: "verlangen",
     translation: "to demand",
-    urdu: "مطالبه کرنا / مانگنا",
+    urdu: "مطالبہ کرنا / مانگنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2232,7 +2232,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vermehrt",
     sie_Sie: "vermehren",
     translation: "to multiply",
-    urdu: "ضرب",
+    urdu: "بڑھانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2262,7 +2262,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vernichtet",
     sie_Sie: "vernichten",
     translation: "to destroy",
-    urdu: "تباہ",
+    urdu: "تباہ کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2277,7 +2277,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "veröffentlicht",
     sie_Sie: "veröffentlichen",
     translation: "to publish",
-    urdu: "شائع کریں",
+    urdu: "شائع کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2292,7 +2292,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verpackt",
     sie_Sie: "verpacken",
     translation: "to pack / package / wrap",
-    urdu: "لپیٹنا / کرنا پیک",
+    urdu: "لپیٹنا / پیک کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2322,7 +2322,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verpennt",
     sie_Sie: "verpennen",
     translation: "to oversleep",
-    urdu: "زیادہ نیند",
+    urdu: "دیر تک سوتے رہ جانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2382,7 +2382,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "versetzt",
     sie_Sie: "versetzen",
     translation: "to move",
-    urdu: "منتقل",
+    urdu: "منتقل کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2397,7 +2397,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "versichert",
     sie_Sie: "versichern",
     translation: "to insure / assure",
-    urdu: "بیمہ کرنا / یقین دالنا / گارنٹی کرنا",
+    urdu: "بیمہ کرنا / یقین دلانا / گارنٹی کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2427,7 +2427,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verstärkt",
     sie_Sie: "verstärken",
     translation: "to strengthen",
-    urdu: "مضبوط",
+    urdu: "مضبوط کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2442,7 +2442,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verteilt",
     sie_Sie: "verteilen",
     translation: "to distribute / allocate / spread",
-    urdu: "تقسیم کرنا / پھیالنا",
+    urdu: "تقسیم کرنا / پھیلانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2457,7 +2457,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vertieft",
     sie_Sie: "vertiefen",
     translation: "to deepen",
-    urdu: "گہرا",
+    urdu: "گہرا کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2472,7 +2472,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "vertont",
     sie_Sie: "vertonen",
     translation: "to set to music",
-    urdu: "آواز کرنا",
+    urdu: "موسیقی میں ڈھالنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2487,7 +2487,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verunsichert",
     sie_Sie: "verunsichern",
     translation: "to unsettle",
-    urdu: "پریشان",
+    urdu: "غیر یقینی میں ڈالنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2517,7 +2517,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verwählt euch",
     sie_Sie: "verwählen sich",
     translation: "to dial the wrong number",
-    urdu: "غلط ڈائل کیا گیا۔",
+    urdu: "غلط نمبر ملانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2547,7 +2547,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verwandelt",
     sie_Sie: "verwandeln",
     translation: "to transform",
-    urdu: "تبدیل",
+    urdu: "تبدیل کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2577,7 +2577,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verwendet",
     sie_Sie: "verwenden",
     translation: "to apply / employ / use",
-    urdu: "استعمال کرنا / اطالق کرنا",
+    urdu: "استعمال کرنا / اطلاق کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2607,7 +2607,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "verwöhnt",
     sie_Sie: "verwöhnen",
     translation: "to pamper",
-    urdu: "الڈ پیار",
+    urdu: "لاڈ پیار کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2667,7 +2667,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "stellt voran",
     sie_Sie: "stellen voran",
     translation: "to precede",
-    urdu: "پہلے",
+    urdu: "شروع میں رکھنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2682,7 +2682,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "setzt voraus",
     sie_Sie: "setzen voraus",
     translation: "to presuppose",
-    urdu: "فرض کریں",
+    urdu: "پہلے سے فرض کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2712,7 +2712,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "sagt vorher",
     sie_Sie: "sagen vorher",
     translation: "to predict",
-    urdu: "پیشن گوئی",
+    urdu: "پیشن گوئی کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2727,7 +2727,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "lebt vor",
     sie_Sie: "leben vor",
     translation: "to set an example / live by example",
-    urdu: "مثال قائم کرنا / مثال سے جینا",
+    urdu: "مثال قائم کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2757,7 +2757,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "wagt",
     sie_Sie: "wagen",
     translation: "to dare",
-    urdu: "ہمت",
+    urdu: "ہمت کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2787,7 +2787,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "wälzt",
     sie_Sie: "wälzen",
     translation: "to roll",
-    urdu: "رول",
+    urdu: "لڑھکانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2847,7 +2847,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "weckt",
     sie_Sie: "wecken",
     translation: "to wake up",
-    urdu: "اٹھو",
+    urdu: "جگانا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2907,7 +2907,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "widmet",
     sie_Sie: "widmen",
     translation: "to dedicate",
-    urdu: "وقف",
+    urdu: "وقف کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2922,7 +2922,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "würdigt",
     sie_Sie: "würdigen",
     translation: "to appreciate",
-    urdu: "تعریف کریں",
+    urdu: "قدر کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -2997,7 +2997,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "arbeitet zusammen",
     sie_Sie: "arbeiten zusammen",
     translation: "to collaborate",
-    urdu: "تعاون کریں",
+    urdu: "تعاون کرنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -3012,7 +3012,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "setzt zusammen",
     sie_Sie: "setzen zusammen",
     translation: "to assemble",
-    urdu: "جمع",
+    urdu: "جوڑنا",
     category: 'Regular Verbs',
     level: 'B1'
   },
@@ -3027,7 +3027,7 @@ export const B1_REGULAR_VERBS_PART2 = [
     ihr: "traut zu",
     sie_Sie: "trauen zu",
     translation: "to trust someone to do something",
-    urdu: "اعتماد",
+    urdu: "کسی کو اہل سمجھنا",
     category: 'Regular Verbs',
     level: 'B1'
   },

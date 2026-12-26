@@ -130,7 +130,7 @@ export const A1_NOUNS = [
     "word": "Antwort",
     "article": "die",
     "plural": "Antworten",
-    "translation": "answer","urdu": "جواب دیں۔",
+    "translation": "answer","urdu": "جواب",
     "category": "Nouns",
     "level": "A1"
   },
@@ -238,7 +238,7 @@ export const A1_NOUNS = [
     "word": "Ausflug",
     "article": "der",
     "plural": "Ausflüge",
-    "translation": "excursion","urdu": "ضمنی سفر",
+    "translation": "excursion","urdu": "سیر",
     "category": "Nouns",
     "level": "A1"
   },
@@ -247,7 +247,7 @@ export const A1_NOUNS = [
     "word": "Ausgang",
     "article": "der",
     "plural": "Ausgänge",
-    "translation": "exit","urdu": "باہر نکلیں۔",
+    "translation": "exit","urdu": "باہر نکلنے کا راستہ",
     "category": "Nouns",
     "level": "A1"
   },
@@ -670,7 +670,7 @@ export const A1_NOUNS = [
     "word": "Dank",
     "article": "der",
     "plural": "",
-    "translation": "gratitude","urdu": "کا شکریہ",
+    "translation": "gratitude","urdu": "شکریہ",
     "category": "Nouns",
     "level": "A1"
   },
@@ -859,7 +859,7 @@ export const A1_NOUNS = [
     "word": "Ende",
     "article": "das",
     "plural": "Enden",
-    "translation": "end","urdu": "ختم",
+    "translation": "end","urdu": "اختتام",
     "category": "Nouns",
     "level": "A1"
   },
@@ -868,7 +868,7 @@ export const A1_NOUNS = [
     "word": "Entschuldigung",
     "article": "die",
     "plural": "Entschuldigungen",
-    "translation": "excuse me / apology","urdu": "معاف کیجئے گا۔",
+    "translation": "excuse me / apology","urdu": "معذرت",
     "category": "Nouns",
     "level": "A1"
   },
@@ -1156,7 +1156,7 @@ export const A1_NOUNS = [
     "word": "Führung",
     "article": "die",
     "plural": "Führungen",
-    "translation": "guided tour / leadership","urdu": "رہنما",
+    "translation": "guided tour / leadership","urdu": "گائیڈڈ ٹور / قیادت",
     "category": "Nouns",
     "level": "A1"
   },

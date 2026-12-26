@@ -1,11 +1,16 @@
 import { VOCABULARY } from '../data/vocabulary';
 import { primarySpelling } from './spelling';
-import { nounRequest, TranslationRequest } from './wordTranslation';
+import { translateText } from './translate';
+import { nounRequest } from './wordTranslation';
 
-// Quiz questions store no article, but without it Google reads "Laden (shop)" as "to shop".
-export function quizNounRequest(german: string, english: string): TranslationRequest {
+export async function translateQuizNoun(german: string, english: string, targetLang: string): Promise<string> {
   const entry = VOCABULARY.find(
     item => item.category === 'Nouns' && primarySpelling(item.word) === primarySpelling(german)
-  );
-  return nounRequest(german, english, (entry as { article?: string } | undefined)?.article);
+  ) as { article?: string; urdu?: string } | undefined;
+
+  if (targetLang === 'ur' && entry?.urdu) return entry.urdu;
+
+  // Quiz questions store no article, but without it Google reads "Laden (shop)" as "to shop".
+  const { text, source } = nounRequest(german, english, entry?.article);
+  return translateText(text, targetLang, source);
 }

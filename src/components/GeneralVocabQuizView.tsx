@@ -131,6 +131,7 @@ export default function GeneralVocabQuizView({ level = "A1", selectedLangCode, o
       const currentQ = questions[currentIndex];
       const translateWord = (word: any) => {
         if (selectedLangCode === 'en') return Promise.resolve<string>(word.translation);
+        if (selectedLangCode === 'ur' && word.urdu) return Promise.resolve<string>(word.urdu);
         const { text, source } = vocabRequest(word);
         return translateText(text, selectedLangCode, source);
       };

@@ -13,7 +13,7 @@ export const B2_REGULAR_VERBS = [
     id: 2, 
     word: "beseelen", 
     translation: "to animate / inspire", 
-    urdu: "متحرک", 
+    urdu: "جان ڈالنا / متاثر کرنا", 
     category: 'Regular Verbs', 
     level: 'B2', 
     principalParts: "beseelt - beseelte - beseelt", 
@@ -33,7 +33,7 @@ export const B2_REGULAR_VERBS = [
     id: 4, 
     word: "gewährleisten", 
     translation: "to ensure, to guarantee", 
-    urdu: "یقینی بنانا / ضمانت دینا", 
+    urdu: "یقینی بنانا", 
     category: 'Regular Verbs', 
     level: 'B2', 
     principalParts: "gewährleistet, gewährleistete, hat gewährleistet", 
@@ -43,7 +43,7 @@ export const B2_REGULAR_VERBS = [
     id: 5, 
     word: "umfassen", 
     translation: "to comprise, to include", 
-    urdu: "شامل کرنا", 
+    urdu: "شامل ہونا / مشتمل ہونا", 
     category: 'Regular Verbs', 
     level: 'B2', 
     principalParts: "umfasst, umfasste, hat umfasst", 
@@ -59,5 +59,5 @@ export const B2_REGULAR_VERBS = [
     principalParts: "vereinbart, vereinbarte, hat vereinbart", 
     conjugation: "ich vereinbare\ndu vereinbarst\ner/sie/es vereinbart\nwir vereinbaren\nihr vereinbart\nsie/Sie vereinbaren" 
   },
-  { id: 7, word: "verschaffen", principalParts: "verschaffen - verschaffte - verschafft", conjugation: "ich verschaffe\ndu verschaffst\ner/sie/es verschafft\nwir verschaffen\nihr verschafft\nsie/Sie verschaffen", translation: "to provide", urdu: "فراہم کریں", category: "Regular Verbs", level: "B2" }
+  { id: 7, word: "verschaffen", principalParts: "verschaffen - verschaffte - verschafft", conjugation: "ich verschaffe\ndu verschaffst\ner/sie/es verschafft\nwir verschaffen\nihr verschafft\nsie/Sie verschaffen", translation: "to provide", urdu: "مہیا کرنا", category: "Regular Verbs", level: "B2" }
 ];

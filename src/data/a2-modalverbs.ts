@@ -50,7 +50,7 @@ export const A2_MODAL_VERBS = [
     word: 'müssen',
     conjugation: 'ich muss\ndu musst\ner/sie/es muss\nwir müssen\nihr müsst\nSie/sie müssen',
     translation: 'must / to have to',
-    urdu: 'ضروری ہونا / ہونا لازم',
+    urdu: 'ضروری ہونا / لازم ہونا',
     category: 'Modal Verbs',
     level: 'A2'
   }

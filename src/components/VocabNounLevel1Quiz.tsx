@@ -1,7 +1,6 @@
 "use client";
 import React, { useState, useEffect } from 'react';
-import { translateText } from '@/utils/translate';
-import { quizNounRequest } from '@/utils/quizTranslation';
+import { translateQuizNoun } from '@/utils/quizTranslation';
 
 interface Question {
   id: string;
@@ -79,7 +78,7 @@ export default function VocabNounLevel1Quiz({ onBack, selectedLangCode }: VocabN
         // Fetch translation for the question word
         const translatedWord = selectedLangCode === 'en'
           ? currentQ.enWord
-          : await translateText(quizNounRequest(currentQ.correctGerman, currentQ.enWord).text, selectedLangCode);
+          : await translateQuizNoun(currentQ.correctGerman, currentQ.enWord, selectedLangCode);
 
         if (isMounted) {
           setTranslatedQuestion(translatedWord);
