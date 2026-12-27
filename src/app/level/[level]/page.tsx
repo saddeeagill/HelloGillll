@@ -23,6 +23,14 @@ const CATEGORY_LABELS: Record<string, string> = {
   "Modal Verbs": "Modalverben",
 };
 
+// Ready-made tests on the client's site. Without a test1 link the built-in quiz is used; without a test2 link Test 2 is hidden.
+const TEST_SITE = 'https://a1-vocabulary-test-1-7g4m.adaptablefrost5.chatgpt.site';
+const TEST_LINKS: Record<string, { test1?: string; test2?: string }> = {
+  A1: { test2: `${TEST_SITE}/test-2.html` },
+  A2: { test1: `${TEST_SITE}/a2-test-1.html`, test2: `${TEST_SITE}/a2-test-2.html` },
+  B1: { test1: `${TEST_SITE}/b1-test-1.html`, test2: `${TEST_SITE}/b1-test-2.html` },
+};
+
 export default function LevelPage() {
   const params = useParams();
   const level = typeof params?.level === 'string' ? params.level : 'A1';
@@ -40,6 +48,8 @@ export default function LevelPage() {
   const [isPrinting, setIsPrinting] = useState(false);
 
   const levelUpper = level.toUpperCase();
+  const test1Link = TEST_LINKS[levelUpper]?.test1;
+  const test2Link = TEST_LINKS[levelUpper]?.test2;
   
   const a1Lektionen = Array.from({ length: 16 }, (_, i) => i + 1);
   // We'll prepare an array for A2 lessons as well (currently empty or placeholder)
@@ -332,24 +342,37 @@ export default function LevelPage() {
                     >
                       Nomen Quiz
                     </button>
-                    <button 
-                      onClick={() => {
-                        setShowGeneralVocabQuiz(true);
-                        setShowNomenQuiz(false);
-                        setSidebarOpen(false);
-                      }}
-                      className={`w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm ${showGeneralVocabQuiz ? 'bg-black text-white' : 'bg-white border-2 border-gray-200 text-black hover:border-black'}`}
-                    >
-                      Test 1
-                    </button>
-                    <a
-                      href="https://a1-vocabulary-test-1-7g4m.adaptablefrost5.chatgpt.site/test-2.html"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm bg-white border-2 border-gray-200 text-black hover:border-black text-center block"
-                    >
-                      Test 2
-                    </a>
+                    {test1Link ? (
+                      <a
+                        href={test1Link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm bg-white border-2 border-gray-200 text-black hover:border-black text-center block"
+                      >
+                        Test 1
+                      </a>
+                    ) : (
+                      <button 
+                        onClick={() => {
+                          setShowGeneralVocabQuiz(true);
+                          setShowNomenQuiz(false);
+                          setSidebarOpen(false);
+                        }}
+                        className={`w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm ${showGeneralVocabQuiz ? 'bg-black text-white' : 'bg-white border-2 border-gray-200 text-black hover:border-black'}`}
+                      >
+                        Test 1
+                      </button>
+                    )}
+                    {test2Link && (
+                      <a
+                        href={test2Link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full py-2 font-bold rounded-xl transition-all text-xs shadow-sm bg-white border-2 border-gray-200 text-black hover:border-black text-center block"
+                      >
+                        Test 2
+                      </a>
+                    )}
                     <button
                       onClick={handleVocabPrint}
                       disabled={isPrinting}
